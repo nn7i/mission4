@@ -1,0 +1,5133 @@
+{
+ "subjects": [
+  {
+   "id": "cb",
+   "name": "Consumer Behaviour",
+   "examDate": "2026-12-07T08:30:00+04:00",
+   "chapters": [
+    {
+     "id": "cb1",
+     "title": "Chapter 1: Introduction to Consumer Behaviour",
+     "topics": [
+      "Meaning of consumer behaviour",
+      "Cognition, Affect, Behavior",
+      "Pre-purchase, purchase, post-purchase",
+      "Nature of consumer behaviour (6 points)",
+      "Scope (what, why, when, where, how often)",
+      "Applications (4)",
+      "Why study consumer behaviour",
+      "Interdisciplinary nature (5 sciences)"
+     ],
+     "questions": [
+      {
+       "id": "cb1-m1",
+       "type": "mcq",
+       "q": "Consumer behaviour is the interaction between which three elements?",
+       "options": [
+        "Need, search and purchase",
+        "Cognition, affect and behavior",
+        "Culture, society and family",
+        "Product, price and place"
+       ],
+       "answer": 1,
+       "explain": "The meaning slide: the interaction takes place between cognition, affect and behavior."
+      },
+      {
+       "id": "cb1-m2",
+       "type": "mcq",
+       "q": "Which element of consumer behaviour is called 'the rational mind'?",
+       "options": [
+        "Attitude",
+        "Cognition",
+        "Affect",
+        "Behavior"
+       ],
+       "answer": 1,
+       "explain": "Cognition = mental processes of acquiring knowledge through thought, experience and the senses."
+      },
+      {
+       "id": "cb1-m3",
+       "type": "mcq",
+       "q": "Affect in consumer behaviour refers to:",
+       "options": [
+        "Positive or negative feelings and emotions towards a product",
+        "The information a consumer collects",
+        "The price of the product",
+        "The actions taken by consumers"
+       ],
+       "answer": 0,
+       "explain": "Affect = the emotional response; + or − feelings towards products or services."
+      },
+      {
+       "id": "cb1-m4",
+       "type": "mcq",
+       "q": "Purchasing decisions, brand loyalty and post-purchase behavior are examples of:",
+       "options": [
+        "Affect",
+        "Behavior",
+        "Cognition",
+        "Perception"
+       ],
+       "answer": 1,
+       "explain": "Behavior is the action component: the outcome of cognition and affect."
+      },
+      {
+       "id": "cb1-m5",
+       "type": "mcq",
+       "q": "The four consumer activities are evaluating, acquiring, using and:",
+       "options": [
+        "Disposing",
+        "Producing",
+        "Promoting",
+        "Advertising"
+       ],
+       "answer": 0,
+       "explain": "Evaluating, acquiring, using, disposing — across pre-purchase, purchase and post-purchase."
+      },
+      {
+       "id": "cb1-m6",
+       "type": "mcq",
+       "q": "In the scope of consumer behaviour, 'Day, week, month, year' answers which question?",
+       "options": [
+        "Why do they buy it?",
+        "Where do they buy it?",
+        "When do they buy it?",
+        "What do they buy?"
+       ],
+       "answer": 2,
+       "explain": "Scope: what (goods & services), why (needs & wants), when (day/week/month/year), where (place), how often (frequency of use)."
+      },
+      {
+       "id": "cb1-m7",
+       "type": "mcq",
+       "q": "Which science studies income and purchasing power and its impact on consumer behaviour?",
+       "options": [
+        "Anthropology",
+        "Sociology",
+        "Psychology",
+        "Economics"
+       ],
+       "answer": 3,
+       "explain": "Economics = income and purchasing power."
+      },
+      {
+       "id": "cb1-m8",
+       "type": "mcq",
+       "q": "The influence of society on the individual through culture is studied by:",
+       "options": [
+        "Social psychology",
+        "Psychology",
+        "Anthropology",
+        "Economics"
+       ],
+       "answer": 2,
+       "explain": "Anthropology = influence of society on the individual via culture."
+      },
+      {
+       "id": "cb1-m9",
+       "type": "mcq",
+       "q": "Which is NOT one of the 4 applications of consumer behaviour?",
+       "options": [
+        "Analyze the environment",
+        "Designing the marketing mix",
+        "Segmentation, targeting and positioning",
+        "Hiring salespeople"
+       ],
+       "answer": 3,
+       "explain": "Applications: analyze the environment; STP; designing the marketing strategy; designing the marketing mix (4Ps)."
+      },
+      {
+       "id": "cb1-m10",
+       "type": "mcq",
+       "q": "Consumer behaviour 'can be studied at micro or macro levels'. This is part of its:",
+       "options": [
+        "Application",
+        "Interdisciplinary nature",
+        "Scope",
+        "Nature"
+       ],
+       "answer": 3,
+       "explain": "It is one of the 6 points in the nature of consumer behaviour."
+      },
+      {
+       "id": "cb1-t1",
+       "type": "tf",
+       "q": "Customers can be individual customers or business/organization customers.",
+       "answer": true,
+       "explain": "Slide 5: type of customer = individual and business/organization."
+      },
+      {
+       "id": "cb1-t2",
+       "type": "tf",
+       "q": "When consumers make decisions, affect is usually the first process.",
+       "answer": false,
+       "explain": "Cognitive processes are often first: gathering information, comparing features and prices."
+      },
+      {
+       "id": "cb1-t3",
+       "type": "tf",
+       "q": "Emotions can be triggered by advertising, brand perception and personal experiences.",
+       "answer": true,
+       "explain": "Stated on the Affect slide."
+      },
+      {
+       "id": "cb1-t4",
+       "type": "tf",
+       "q": "Consumer behaviour is descriptive and analytical.",
+       "answer": true,
+       "explain": "One of the 6 points of its nature."
+      },
+      {
+       "id": "cb1-t5",
+       "type": "tf",
+       "q": "Consumer behaviour is a science only, not an art.",
+       "answer": false,
+       "explain": "Nature: consumer behaviour is a science as well as an art."
+      },
+      {
+       "id": "cb1-t6",
+       "type": "tf",
+       "q": "Consumer behaviour is static and does not change.",
+       "answer": false,
+       "explain": "It is dynamic and interacting in nature; consumer preferences keep changing."
+      },
+      {
+       "id": "cb1-t7",
+       "type": "tf",
+       "q": "Consumers always act and react exactly as the theory suggests.",
+       "answer": false,
+       "explain": "One reason to study CB: consumers do NOT always act as the theory would suggest."
+      },
+      {
+       "id": "cb1-t8",
+       "type": "tf",
+       "q": "Sociology studies groups and group dynamics in buying behaviour.",
+       "answer": true,
+       "explain": "Sociology = groups and group dynamics."
+      },
+      {
+       "id": "cb1-t9",
+       "type": "tf",
+       "q": "Social psychology studies how an individual operates in a group.",
+       "answer": true,
+       "explain": "Social psychology = the individual in a group."
+      },
+      {
+       "id": "cb1-t10",
+       "type": "tf",
+       "q": "Consumer behaviour involves the process of exchange.",
+       "answer": true,
+       "explain": "One of the 6 points of its nature."
+      },
+      {
+       "id": "cb1-s1",
+       "type": "short",
+       "q": "Define cognition, affect and behavior in consumer behaviour.",
+       "modelAnswer": "Cognition is the rational mind: mental processes of gaining knowledge through thought, experience and the senses (collecting information, comparing features and prices). Affect is the emotional response: positive or negative feelings towards a product or service. Behavior is the action component: the purchase, brand loyalty and post-purchase behaviour that result from cognition and affect.",
+       "points": [
+        "Cognition = rational mind / knowledge and information",
+        "Affect = feelings and emotions (+ or −)",
+        "Behavior = action / purchase decision",
+        "Behavior results from cognition and affect"
+       ]
+      },
+      {
+       "id": "cb1-s2",
+       "type": "short",
+       "q": "List the scope of consumer behaviour.",
+       "modelAnswer": "What consumers buy (goods and services), why they buy it (needs and wants), when they buy it (day, week, month, year), where they buy it (place), and how often they use it (frequency of use).",
+       "points": [
+        "What – goods & services",
+        "Why – needs & wants",
+        "When – day/week/month/year",
+        "Where – place",
+        "How often – frequency of use"
+       ]
+      },
+      {
+       "id": "cb1-s3",
+       "type": "short",
+       "q": "Mention the four applications of consumer behaviour.",
+       "modelAnswer": "1) Analyze the environment. 2) Segmentation, targeting and positioning (segment the market, select target market, position the product). 3) Designing the marketing strategy (consumer, environment and marketing strategies). 4) Designing the marketing mix: the 4Ps (product, price, place, promotion).",
+       "points": [
+        "Analyze the environment",
+        "Segmentation, targeting, positioning",
+        "Designing marketing strategy",
+        "Designing marketing mix (4Ps)"
+       ]
+      },
+      {
+       "id": "cb1-s4",
+       "type": "short",
+       "q": "Give four reasons why marketers study consumer behaviour.",
+       "modelAnswer": "Consumers do not always act or react as theory suggests; consumer preferences are changing; consumer research; meeting the special needs of customers; rapid introduction of new products. It also helps marketers understand and predict consumption patterns and why consumers behave differently.",
+       "points": [
+        "Consumers don't act as theory suggests",
+        "Preferences are changing",
+        "Consumer research",
+        "Special needs of customers",
+        "Rapid introduction of new products"
+       ]
+      },
+      {
+       "id": "cb1-s5",
+       "type": "short",
+       "q": "Explain the interdisciplinary nature of consumer behaviour.",
+       "modelAnswer": "Consumer behaviour borrows from several sciences: Psychology (the individual and individual determinants), Sociology (groups and group dynamics), Social psychology (how the individual operates in a group), Anthropology (influence of society/culture on the individual), and Economics (income and purchasing power).",
+       "points": [
+        "Psychology – individual",
+        "Sociology – groups",
+        "Social psychology – individual in group",
+        "Anthropology – culture",
+        "Economics – income & purchasing power"
+       ]
+      },
+      {
+       "id": "cb1-e1",
+       "type": "essay",
+       "q": "Define consumer behaviour and explain the ABC elements (cognition, affect, behavior) with an example of buying a product.",
+       "modelAnswer": "Consumer behaviour is the study of the elements that influence individuals' purchasing decisions; it is the interplay of forces during consumption (the consumer and his environment) and covers evaluating, acquiring, using and disposing of products in the pre-purchase, purchase and post-purchase stages. It is the interaction between three elements. Cognition (rational mind): the consumer gathers information, compares features and prices — e.g. reading reviews of two phones. Affect (emotional response): positive or negative feelings shaped by ads, brand perception and experience — e.g. feeling excited about a brand. Behavior (action): the outcome — buying the phone, staying loyal, post-purchase evaluation. Marketers use this to design messages that inform (cognition) and create feelings (affect) leading to purchase (behavior).",
+       "points": [
+        "Definition of consumer behaviour",
+        "Evaluating, acquiring, using, disposing / 3 stages",
+        "Cognition explained + example",
+        "Affect explained + example",
+        "Behavior explained + example",
+        "Why it matters for marketers"
+       ]
+      },
+      {
+       "id": "cb1-e2",
+       "type": "essay",
+       "q": "Explain the nature of consumer behaviour.",
+       "modelAnswer": "1) It is influenced by various factors: marketing (product design, price, promotion, packaging) and individual and environmental determinants. 2) It can be studied at micro or macro levels. 3) It is dynamic and interacting in nature — it keeps changing. 4) It involves the process of exchange. 5) It is a science as well as an art. 6) It is descriptive and analytical. Conclusion: because CB is dynamic and complex, marketers must keep studying it.",
+       "points": [
+        "Influenced by various factors",
+        "Micro or macro levels",
+        "Dynamic and interacting",
+        "Process of exchange",
+        "Science and art",
+        "Descriptive and analytical"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cb2",
+     "title": "Chapter 2: Diffusion of Innovation",
+     "topics": [
+      "What is innovation (3 meanings)",
+      "4 perspectives: firm, product, market, consumer oriented",
+      "Diffusion (macro) – Schiffman definition",
+      "Rate of adoption",
+      "Adopter categories + percentages",
+      "Non-adopter categories (5)",
+      "Adoption process (5 stages, micro)"
+     ],
+     "questions": [
+      {
+       "id": "cb2-m1",
+       "type": "mcq",
+       "q": "Diffusion is described as a:",
+       "options": [
+        "Personal process",
+        "Macro process",
+        "Pricing process",
+        "Micro process"
+       ],
+       "answer": 1,
+       "explain": "Diffusion = macro process (spread in the market). Adoption = micro process (the individual)."
+      },
+      {
+       "id": "cb2-m2",
+       "type": "mcq",
+       "q": "In the innovation perspectives, a product is 'new' if the consumer believes it to be so. This is:",
+       "options": [
+        "Consumer-oriented",
+        "Market-oriented",
+        "Product-oriented",
+        "Firm-oriented"
+       ],
+       "answer": 0,
+       "explain": "Consumer-oriented: based on consumers' perception."
+      },
+      {
+       "id": "cb2-m3",
+       "type": "mcq",
+       "q": "A product is innovative if it is new for the company, ignoring if it exists in the market. This is:",
+       "options": [
+        "Consumer-oriented",
+        "Market-oriented",
+        "Firm-oriented",
+        "Product-oriented"
+       ],
+       "answer": 2,
+       "explain": "Firm-oriented: new for the company."
+      },
+      {
+       "id": "cb2-m4",
+       "type": "mcq",
+       "q": "What percentage of adopters are innovators?",
+       "options": [
+        "16%",
+        "34%",
+        "2.5%",
+        "13.5%"
+       ],
+       "answer": 2,
+       "explain": "Innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%."
+      },
+      {
+       "id": "cb2-m5",
+       "type": "mcq",
+       "q": "Laggards represent:",
+       "options": [
+        "2.5%",
+        "13.5%",
+        "16%",
+        "34%"
+       ],
+       "answer": 2,
+       "explain": "Laggards = 16%, the last to adopt."
+      },
+      {
+       "id": "cb2-m6",
+       "type": "mcq",
+       "q": "Consumers who collect data and evaluate, and take longer than early adopters, are:",
+       "options": [
+        "Laggards",
+        "Innovators",
+        "Late majority",
+        "Early majority"
+       ],
+       "answer": 3,
+       "explain": "Early majority: similar to early adopters but take longer because they evaluate first."
+      },
+      {
+       "id": "cb2-m7",
+       "type": "mcq",
+       "q": "Consumers who buy only after others tried first, following family and friends' advice, are:",
+       "options": [
+        "Early adopters",
+        "Early majority",
+        "Innovators",
+        "Late majority"
+       ],
+       "answer": 3,
+       "explain": "Late majority follow family and friend suggestions."
+      },
+      {
+       "id": "cb2-m8",
+       "type": "mcq",
+       "q": "Non-adopters who are aware of the product but feel it is not meant for them are:",
+       "options": [
+        "Symbolic rejecters",
+        "Trial rejecters",
+        "Unaware group",
+        "Symbolic adopters"
+       ],
+       "answer": 0,
+       "explain": "Symbolic rejecters: aware, but feel it is not meant for them."
+      },
+      {
+       "id": "cb2-m9",
+       "type": "mcq",
+       "q": "Non-adopters who tried the product but did not find it suitable are:",
+       "options": [
+        "Unaware group",
+        "Trial rejecters",
+        "Symbolic adopters",
+        "Trial adopters"
+       ],
+       "answer": 1,
+       "explain": "Trial rejecters tried it and found it unsuitable."
+      },
+      {
+       "id": "cb2-m10",
+       "type": "mcq",
+       "q": "In which adoption stage does the consumer try the product on a small scale?",
+       "options": [
+        "Interest",
+        "Evaluation",
+        "Trial",
+        "Awareness"
+       ],
+       "answer": 2,
+       "explain": "Trial: small-scale use to estimate value."
+      },
+      {
+       "id": "cb2-t1",
+       "type": "tf",
+       "q": "Adoption is a micro process that focuses on the stages an individual passes through.",
+       "answer": true,
+       "explain": "Adoption = micro; diffusion = macro."
+      },
+      {
+       "id": "cb2-t2",
+       "type": "tf",
+       "q": "Innovators are the last to adopt a new product.",
+       "answer": false,
+       "explain": "Innovators are the first; laggards are the last."
+      },
+      {
+       "id": "cb2-t3",
+       "type": "tf",
+       "q": "Early majority and late majority each represent 34% of adopters.",
+       "answer": true,
+       "explain": "Both are 34%."
+      },
+      {
+       "id": "cb2-t4",
+       "type": "tf",
+       "q": "Rate of adoption is the period taken for a new product to be accepted by the target market.",
+       "answer": true,
+       "explain": "Definition on 'Adoption of innovation' slide."
+      },
+      {
+       "id": "cb2-t5",
+       "type": "tf",
+       "q": "Rogers classified consumers into adopter categories based on the time they take to adopt a product.",
+       "answer": true,
+       "explain": "Adopter categories – Rogers, based on time."
+      },
+      {
+       "id": "cb2-t6",
+       "type": "tf",
+       "q": "Product-oriented innovation means the product is new in form, attribute and feature.",
+       "answer": true,
+       "explain": "Changes in technology, form, attribute and feature."
+      },
+      {
+       "id": "cb2-t7",
+       "type": "tf",
+       "q": "Symbolic adopters have already tried the product.",
+       "answer": false,
+       "explain": "Symbolic adopters believe it is for them but have NOT tried it yet."
+      },
+      {
+       "id": "cb2-t8",
+       "type": "tf",
+       "q": "Non-adopters may reject a product because it does not suit their culture or socio-economic class.",
+       "answer": true,
+       "explain": "Reasons: culture, socio-economic class, or no need."
+      },
+      {
+       "id": "cb2-t9",
+       "type": "tf",
+       "q": "In the awareness stage, the consumer has full information about the product.",
+       "answer": false,
+       "explain": "In awareness, the consumer knows of the product but lacks information."
+      },
+      {
+       "id": "cb2-t10",
+       "type": "tf",
+       "q": "Diffusion spreads through communication such as mass media, salespeople or informal conversations.",
+       "answer": true,
+       "explain": "From Schiffman's definition."
+      },
+      {
+       "id": "cb2-s1",
+       "type": "short",
+       "q": "Define diffusion according to Schiffman.",
+       "modelAnswer": "Diffusion is the process by which the acceptance of an innovation (a new product, service, idea or practice) is spread by communication (mass media, salespeople or informal conversations) to members of a social system (a target market) over a period of time. It is a macro process.",
+       "points": [
+        "Acceptance of an innovation",
+        "Spread by communication",
+        "To members of a social system / target market",
+        "Over a period of time",
+        "Macro process"
+       ]
+      },
+      {
+       "id": "cb2-s2",
+       "type": "short",
+       "q": "List the five adopter categories with their percentages.",
+       "modelAnswer": "Innovators 2.5%, Early adopters 13.5%, Early majority 34%, Late majority 34%, Laggards 16%.",
+       "points": [
+        "Innovators 2.5%",
+        "Early adopters 13.5%",
+        "Early majority 34%",
+        "Late majority 34%",
+        "Laggards 16%"
+       ]
+      },
+      {
+       "id": "cb2-s3",
+       "type": "short",
+       "q": "Explain the four perspectives to defining innovation.",
+       "modelAnswer": "Firm-oriented: new for the company, regardless of the market. Product-oriented: new in form, attribute and feature (technology changes). Market-oriented: new if the market has little exposure to it / low sales penetration. Consumer-oriented: new if the consumer believes it is new (perception).",
+       "points": [
+        "Firm-oriented",
+        "Product-oriented",
+        "Market-oriented",
+        "Consumer-oriented"
+       ]
+      },
+      {
+       "id": "cb2-s4",
+       "type": "short",
+       "q": "Mention the non-adopter categories.",
+       "modelAnswer": "Unaware group (unaware of the product), Symbolic rejecters (aware but feel it is not for them), Symbolic adopters (aware and believe it is for them but haven't tried it), Trial adopters (tried it but haven't purchased yet), Trial rejecters (tried it but did not find it suitable).",
+       "points": [
+        "Unaware group",
+        "Symbolic rejecters",
+        "Symbolic adopters",
+        "Trial adopters",
+        "Trial rejecters"
+       ]
+      },
+      {
+       "id": "cb2-s5",
+       "type": "short",
+       "q": "What is the difference between diffusion and adoption?",
+       "modelAnswer": "Diffusion is a macro process: the spread of a new product among the potential market (acceptance/rejection by the segment). Adoption is a micro process: the stages an individual passes through while accepting or rejecting a new product.",
+       "points": [
+        "Diffusion = macro / market",
+        "Adoption = micro / individual"
+       ]
+      },
+      {
+       "id": "cb2-e1",
+       "type": "essay",
+       "q": "Explain the adoption process stages with an example of a new product.",
+       "modelAnswer": "Adoption is a micro process: the stages an individual passes through when accepting or rejecting a new product. 1) Awareness: consumer becomes aware but lacks information (sees an ad for a new smartwatch). 2) Interest: develops interest and seeks information (reads reviews). 3) Evaluation: evaluates whether it is worth it or more information is needed. 4) Trial: tries it on a small scale (tests it in the store). 5) Adoption/Rejection: based on the trial and experience, decides to buy and keep using it or reject it.",
+       "points": [
+        "Definition (micro process)",
+        "Awareness",
+        "Interest",
+        "Evaluation",
+        "Trial",
+        "Adoption/Rejection",
+        "Example used"
+       ]
+      },
+      {
+       "id": "cb2-e2",
+       "type": "essay",
+       "q": "Explain the adopter categories in the diffusion process.",
+       "modelAnswer": "Rogers classified consumers by the time they take to adopt. Innovators (2.5%): the first to buy a new product. Early adopters (13.5%): buy because of their need, early. Early majority (34%): similar to early adopters but take longer as they collect data and evaluate. Late majority (34%): buy only after others tried it, following family and friends. Laggards (16%): the last to adopt. Marketers target innovators and early adopters first to start the spread.",
+       "points": [
+        "Rogers / based on time",
+        "Innovators 2.5%",
+        "Early adopters 13.5%",
+        "Early majority 34%",
+        "Late majority 34%",
+        "Laggards 16%"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cb3",
+     "title": "Chapter 3: Factors Affecting Consumer Behaviour",
+     "topics": [
+      "5 groups: cultural, social, situational, personal, psychological + marketing",
+      "Marketing factors 4Ps with examples",
+      "Personal factors",
+      "Psychological: learning, attitude, motives, perception, beliefs",
+      "ABC model of attitude",
+      "Situational influences (5)",
+      "Social factors: reference groups, family, roles & status",
+      "Cultural factors"
+     ],
+     "questions": [
+      {
+       "id": "cb3-m1",
+       "type": "mcq",
+       "q": "A student buys from a nearby store because it is easy to access. Which P influences him?",
+       "options": [
+        "Product",
+        "Place",
+        "Promotion",
+        "Price"
+       ],
+       "answer": 1,
+       "explain": "Place = locations/channels; ease of access."
+      },
+      {
+       "id": "cb3-m2",
+       "type": "mcq",
+       "q": "Learning, attitude, motives, perception and beliefs are:",
+       "options": [
+        "Personal factors",
+        "Situational influences",
+        "Social factors",
+        "Psychological factors"
+       ],
+       "answer": 3,
+       "explain": "The 5 psychological factors."
+      },
+      {
+       "id": "cb3-m3",
+       "type": "mcq",
+       "q": "'Changes in individual behavior caused by experience' is the definition of:",
+       "options": [
+        "Learning",
+        "Belief",
+        "Motive",
+        "Perception"
+       ],
+       "answer": 0,
+       "explain": "Learning."
+      },
+      {
+       "id": "cb3-m4",
+       "type": "mcq",
+       "q": "'The inner drive that motivates a person to act' is:",
+       "options": [
+        "Perception",
+        "Culture",
+        "Motive",
+        "Attitude"
+       ],
+       "answer": 2,
+       "explain": "Motive – e.g. pride and possession, love and affection, comfort and convenience."
+      },
+      {
+       "id": "cb3-m5",
+       "type": "mcq",
+       "q": "'People believe Chinese products are cheap but may have low quality' is an example of:",
+       "options": [
+        "Motive",
+        "Learning",
+        "Belief",
+        "Task"
+       ],
+       "answer": 2,
+       "explain": "Belief = descriptive thought based on knowledge, opinion, faith, trust."
+      },
+      {
+       "id": "cb3-m6",
+       "type": "mcq",
+       "q": "A bargain hunter buys quickly to please an impatient friend. This is:",
+       "options": [
+        "Social surroundings",
+        "Momentary conditions",
+        "Physical surroundings",
+        "Time factor"
+       ],
+       "answer": 0,
+       "explain": "Social surroundings = other people present at purchase."
+      },
+      {
+       "id": "cb3-m7",
+       "type": "mcq",
+       "q": "A consumer buys more on payday than at the end of the month. This is:",
+       "options": [
+        "Beliefs",
+        "Momentary conditions",
+        "Time factor",
+        "Task"
+       ],
+       "answer": 2,
+       "explain": "Time factor: hour, day, season, payday."
+      },
+      {
+       "id": "cb3-m8",
+       "type": "mcq",
+       "q": "Buying a different brand because the product is a gift is an example of:",
+       "options": [
+        "Social surroundings",
+        "Learning",
+        "Task",
+        "Perception"
+       ],
+       "answer": 2,
+       "explain": "Task = what the product will be used for."
+      },
+      {
+       "id": "cb3-m9",
+       "type": "mcq",
+       "q": "Reference groups, family, and roles & status are:",
+       "options": [
+        "Psychological factors",
+        "Social factors",
+        "Cultural factors",
+        "Personal factors"
+       ],
+       "answer": 1,
+       "explain": "Social factors."
+      },
+      {
+       "id": "cb3-m10",
+       "type": "mcq",
+       "q": "Age, gender, education, income level and status are:",
+       "options": [
+        "Personal factors",
+        "Cultural factors",
+        "Situational factors",
+        "Marketing factors"
+       ],
+       "answer": 0,
+       "explain": "Personal factors (plus personality, lifestyle, family size)."
+      },
+      {
+       "id": "cb3-t1",
+       "type": "tf",
+       "q": "Store décor such as colors, light and smell is part of physical surroundings.",
+       "answer": true,
+       "explain": "Also location, layout, noise level, merchandise display."
+      },
+      {
+       "id": "cb3-t2",
+       "type": "tf",
+       "q": "Mood of the customer at the time of purchase is called momentary conditions.",
+       "answer": true,
+       "explain": "A happy customer decides differently."
+      },
+      {
+       "id": "cb3-t3",
+       "type": "tf",
+       "q": "Individuals with the same needs always purchase the same products.",
+       "answer": false,
+       "explain": "Difference in perception makes them buy differently."
+      },
+      {
+       "id": "cb3-t4",
+       "type": "tf",
+       "q": "Attitude is a tendency to respond in a given manner to a particular situation or object.",
+       "answer": true,
+       "explain": "E.g. likes Nike → buys Nike."
+      },
+      {
+       "id": "cb3-t5",
+       "type": "tf",
+       "q": "Family is the main reference group that may influence consumer behaviour.",
+       "answer": true,
+       "explain": "Social factors slide."
+      },
+      {
+       "id": "cb3-t6",
+       "type": "tf",
+       "q": "Culture includes race, religion, tradition and moral values.",
+       "answer": true,
+       "explain": "Plus subcultures like sects and language."
+      },
+      {
+       "id": "cb3-t7",
+       "type": "tf",
+       "q": "In the ABC model, 'tea has many health benefits' represents affect.",
+       "answer": false,
+       "explain": "That is cognition (beliefs). Affect = 'I love tea, it makes me calm'."
+      },
+      {
+       "id": "cb3-t8",
+       "type": "tf",
+       "q": "Perception is the impression one forms about a situation or object.",
+       "answer": true,
+       "explain": "E.g. Dell is the best laptop for some, just one brand for others."
+      },
+      {
+       "id": "cb3-t9",
+       "type": "tf",
+       "q": "Price influences consumers because they compare it with their budget and expected value.",
+       "answer": true,
+       "explain": "Marketing factors – price."
+      },
+      {
+       "id": "cb3-t10",
+       "type": "tf",
+       "q": "Highly educated persons may spend more on books and personal care products.",
+       "answer": true,
+       "explain": "Personal factors – education."
+      },
+      {
+       "id": "cb3-s1",
+       "type": "short",
+       "q": "List the five psychological factors and define two of them.",
+       "modelAnswer": "Learning, attitude, motives, perception, beliefs. Learning: changes in behaviour caused by experience. Motive: the inner drive that motivates a person to act in a certain way.",
+       "points": [
+        "Learning",
+        "Attitude",
+        "Motives",
+        "Perception",
+        "Beliefs",
+        "Two correct definitions"
+       ]
+      },
+      {
+       "id": "cb3-s2",
+       "type": "short",
+       "q": "Mention the five situational influences.",
+       "modelAnswer": "Physical surroundings, social surroundings, time factor, task, momentary conditions.",
+       "points": [
+        "Physical surroundings",
+        "Social surroundings",
+        "Time factor",
+        "Task",
+        "Momentary conditions"
+       ]
+      },
+      {
+       "id": "cb3-s3",
+       "type": "short",
+       "q": "Explain the ABC model of attitude with an example.",
+       "modelAnswer": "Cognition (beliefs): 'Tea has many health benefits.' Affect (feeling): 'I love tea, it makes me feel calm and relaxed.' Behavior (action): 'I always have a cup of tea as soon as I get home from work.'",
+       "points": [
+        "Cognition = beliefs",
+        "Affect = feeling",
+        "Behavior = action",
+        "Example"
+       ]
+      },
+      {
+       "id": "cb3-s4",
+       "type": "short",
+       "q": "Mention three buying motives.",
+       "modelAnswer": "Pride and possession; love and affection; comfort and convenience.",
+       "points": [
+        "Pride and possession",
+        "Love and affection",
+        "Comfort and convenience"
+       ]
+      },
+      {
+       "id": "cb3-s5",
+       "type": "short",
+       "q": "Explain the three social factors.",
+       "modelAnswer": "Reference groups: small groups like colleagues, club members, friends, neighbours and family. Family: the main reference group influencing behaviour. Roles and status: the role a person performs in a group (family, club, organization) and the status it gives.",
+       "points": [
+        "Reference groups",
+        "Family",
+        "Roles and status"
+       ]
+      },
+      {
+       "id": "cb3-e1",
+       "type": "essay",
+       "q": "Explain the marketing factors (4Ps) that affect consumer behaviour, with an example for each.",
+       "modelAnswer": "Product: a good or service that satisfies needs; customers choose on quality, design, features, brand — a student buys a phone with a good camera and long battery. Price: money paid; customers compare with budget and value — a student chooses a cheaper phone that fits the budget. Place: locations and channels; customers prefer easy access — a student buys from a nearby store. Promotion: ways to reach customers; the right promotion influences purchase — a company advertises a new perfume on Instagram to reach young customers.",
+       "points": [
+        "Product + example",
+        "Price + example",
+        "Place + example",
+        "Promotion + example"
+       ]
+      },
+      {
+       "id": "cb3-e2",
+       "type": "essay",
+       "q": "Explain situational influences on consumer behaviour with examples.",
+       "modelAnswer": "1) Physical surroundings: store location, décor (colors, light, smell), layout, noise level, merchandise display. 2) Social surroundings: other people with the customer — a bargain hunter with an impatient friend buys quickly. 3) Time factor: hour, day, season — more shopping on payday than at month end. 4) Task: purpose of the product — buying a different brand as a gift. 5) Momentary conditions: mood at purchase — a happy customer decides differently.",
+       "points": [
+        "Physical surroundings",
+        "Social surroundings",
+        "Time factor",
+        "Task",
+        "Momentary conditions",
+        "Examples"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cb4",
+     "title": "Chapter 4: Consumer Decision Making",
+     "topics": [
+      "Definition of decision making (2)",
+      "Programmed vs non-programmed decisions",
+      "Levels: EPS, LPS, RPS",
+      "Five buying roles",
+      "5-step decision process with AC example"
+     ],
+     "questions": [
+      {
+       "id": "cb4-m1",
+       "type": "mcq",
+       "q": "Buying the same brand of bottled water every day is a:",
+       "options": [
+        "Extensive decision",
+        "Non-programmed decision",
+        "Emergency decision",
+        "Programmed decision"
+       ],
+       "answer": 3,
+       "explain": "Programmed = routine, habitual, low involvement."
+      },
+      {
+       "id": "cb4-m2",
+       "type": "mcq",
+       "q": "Buying a new car for the first time is a:",
+       "options": [
+        "Programmed decision",
+        "Limited decision",
+        "Non-programmed decision",
+        "Routinized decision"
+       ],
+       "answer": 2,
+       "explain": "Non-programmed = unique, high involvement."
+      },
+      {
+       "id": "cb4-m3",
+       "type": "mcq",
+       "q": "The consumer is unfamiliar with the product category and does not know the decision criteria. This is:",
+       "options": [
+        "RPS",
+        "LPS",
+        "EPS",
+        "Programmed"
+       ],
+       "answer": 2,
+       "explain": "Extensive problem solving."
+      },
+      {
+       "id": "cb4-m4",
+       "type": "mcq",
+       "q": "A laptop replacing a desktop is an example of:",
+       "options": [
+        "LPS",
+        "Programmed decision",
+        "EPS",
+        "RPS"
+       ],
+       "answer": 0,
+       "explain": "Limited problem solving example from the slide."
+      },
+      {
+       "id": "cb4-m5",
+       "type": "mcq",
+       "q": "Which level involves inexpensive, frequently bought goods with no risk and possible brand loyalty?",
+       "options": [
+        "LPS",
+        "RPS",
+        "EPS",
+        "Non-programmed"
+       ],
+       "answer": 1,
+       "explain": "Routinized problem solving."
+      },
+      {
+       "id": "cb4-m6",
+       "type": "mcq",
+       "q": "The person who first suggests buying a product is the:",
+       "options": [
+        "Initiator",
+        "Decider",
+        "User",
+        "Influencer"
+       ],
+       "answer": 0,
+       "explain": "Initiator identifies the need first."
+      },
+      {
+       "id": "cb4-m7",
+       "type": "mcq",
+       "q": "The person who decides what to buy, when, where and how is the:",
+       "options": [
+        "Decider",
+        "Buyer",
+        "Influencer",
+        "Initiator"
+       ],
+       "answer": 0,
+       "explain": "Decider."
+      },
+      {
+       "id": "cb4-m8",
+       "type": "mcq",
+       "q": "The person who makes the actual transaction is the:",
+       "options": [
+        "User",
+        "Decider",
+        "Buyer",
+        "Influencer"
+       ],
+       "answer": 2,
+       "explain": "Buyer = makes the transaction / physical purchase."
+      },
+      {
+       "id": "cb4-m9",
+       "type": "mcq",
+       "q": "Comparing air conditioners on price, quality and energy efficiency happens in which step?",
+       "options": [
+        "Information search",
+        "Need recognition",
+        "Purchase decision",
+        "Evaluation of alternatives"
+       ],
+       "answer": 3,
+       "explain": "Evaluation of alternatives uses criteria."
+      },
+      {
+       "id": "cb4-m10",
+       "type": "mcq",
+       "q": "Buying the same brand again and recommending it happens in:",
+       "options": [
+        "Need recognition",
+        "Purchase decision",
+        "Information search",
+        "Post-purchase evaluation"
+       ],
+       "answer": 3,
+       "explain": "Post-purchase: the process continues while using the product."
+      },
+      {
+       "id": "cb4-t1",
+       "type": "tf",
+       "q": "Decision making is the process of choosing between two or more alternatives.",
+       "answer": true,
+       "explain": "Definition one."
+      },
+      {
+       "id": "cb4-t2",
+       "type": "tf",
+       "q": "EPS goods are low involvement and inexpensive.",
+       "answer": false,
+       "explain": "EPS goods are high involvement, expensive, infrequent, risky, often first-time purchases."
+      },
+      {
+       "id": "cb4-t3",
+       "type": "tf",
+       "q": "In LPS, the consumer knows the product category but is unaware of the various brands.",
+       "answer": true,
+       "explain": "LPS definition."
+      },
+      {
+       "id": "cb4-t4",
+       "type": "tf",
+       "q": "The user is the person who actually consumes the product.",
+       "answer": true,
+       "explain": "User."
+      },
+      {
+       "id": "cb4-t5",
+       "type": "tf",
+       "q": "Need recognition is the last step of the decision process.",
+       "answer": false,
+       "explain": "It is the first; post-purchase evaluation is last."
+      },
+      {
+       "id": "cb4-t6",
+       "type": "tf",
+       "q": "Information search includes searching online and visiting stores to compare.",
+       "answer": true,
+       "explain": "AC example."
+      },
+      {
+       "id": "cb4-t7",
+       "type": "tf",
+       "q": "Non-programmed decisions require a lot of information gathering and thought.",
+       "answer": true,
+       "explain": "Unique/novel problems, high involvement."
+      },
+      {
+       "id": "cb4-t8",
+       "type": "tf",
+       "q": "Marketers do not need to understand buying roles.",
+       "answer": false,
+       "explain": "They need them to frame suitable strategies."
+      },
+      {
+       "id": "cb4-t9",
+       "type": "tf",
+       "q": "In RPS the consumer is aware of both the decision criteria and the brands.",
+       "answer": true,
+       "explain": "Well informed and experienced."
+      },
+      {
+       "id": "cb4-t10",
+       "type": "tf",
+       "q": "The consumer decision process is a continuous interaction between environment, thinking and feeling, and actions.",
+       "answer": true,
+       "explain": "Slide 15."
+      },
+      {
+       "id": "cb4-s1",
+       "type": "short",
+       "q": "List the five steps of the consumer decision-making process.",
+       "modelAnswer": "Need recognition, information search, evaluation of alternatives, purchase decision, post-purchase evaluation.",
+       "points": [
+        "Need recognition",
+        "Information search",
+        "Evaluation of alternatives",
+        "Purchase decision",
+        "Post-purchase evaluation"
+       ]
+      },
+      {
+       "id": "cb4-s2",
+       "type": "short",
+       "q": "Mention the five buying roles.",
+       "modelAnswer": "Initiator (suggests the idea), Influencer (influences the choice), Decider (makes the final decision), Buyer (makes the transaction), User (consumes the product).",
+       "points": [
+        "Initiator",
+        "Influencer",
+        "Decider",
+        "Buyer",
+        "User"
+       ]
+      },
+      {
+       "id": "cb4-s3",
+       "type": "short",
+       "q": "Differentiate between programmed and non-programmed decisions with examples.",
+       "modelAnswer": "Programmed: routine, regular problems; simple, habitual, low involvement — buying the same bottled water daily. Non-programmed: unique or new problems needing much information and thought; infrequent, specialty or emergency goods, high involvement — buying a new car for the first time.",
+       "points": [
+        "Programmed definition",
+        "Programmed example",
+        "Non-programmed definition",
+        "Non-programmed example"
+       ]
+      },
+      {
+       "id": "cb4-s4",
+       "type": "short",
+       "q": "Give two definitions of decision making.",
+       "modelAnswer": "1) The process of choosing between two or more alternatives. 2) The process of gathering and processing information, evaluating it and selecting the best possible option to solve a problem or make a buying choice.",
+       "points": [
+        "Choosing between 2+ alternatives",
+        "Gathering, evaluating, selecting best option"
+       ]
+      },
+      {
+       "id": "cb4-s5",
+       "type": "short",
+       "q": "Mention the three levels of consumer decision making.",
+       "modelAnswer": "Extensive problem solving (EPS), Limited problem solving (LPS), Routinized problem solving (RPS).",
+       "points": [
+        "EPS",
+        "LPS",
+        "RPS"
+       ]
+      },
+      {
+       "id": "cb4-e1",
+       "type": "essay",
+       "q": "Explain the five steps of the consumer decision-making process using the example of buying an air conditioner.",
+       "modelAnswer": "1) Need recognition: the AC stops working in summer, the buyer feels hot and decides to buy a new one. 2) Information search: searches online and visits stores to compare ACs and prices. 3) Evaluation of alternatives: sets criteria (price, quality, energy efficiency) and evaluates each option. 4) Purchase decision: chooses the best AC and buys it from the store with the best price and quality. 5) Post-purchase evaluation: if satisfied, buys the same brand again and recommends it; the process continues during use.",
+       "points": [
+        "Need recognition",
+        "Information search",
+        "Evaluation of alternatives",
+        "Purchase decision",
+        "Post-purchase evaluation",
+        "AC example throughout"
+       ]
+      },
+      {
+       "id": "cb4-e2",
+       "type": "essay",
+       "q": "Compare the three levels of consumer decision making (EPS, LPS, RPS).",
+       "modelAnswer": "EPS: consumer unfamiliar with the category and criteria; must learn criteria, brands, then choose; high involvement, expensive, infrequent, risky, first-time purchases. LPS: familiar with the category but not with new brands; adds/modifies knowledge; low involvement, moderately priced, frequent, less risk — laptop replacing desktop, second TV. RPS: well informed about criteria and brands; low involvement, inexpensive, frequent, no risk; routine, habit, brand loyalty.",
+       "points": [
+        "EPS explained",
+        "EPS product types",
+        "LPS explained + example",
+        "RPS explained",
+        "Comparison of involvement/price/risk"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cb5",
+     "title": "Chapter 5: The Arab Consumer & Consumer Protection Law",
+     "topics": [
+      "Traits of the Middle Eastern Arab consumer",
+      "Brands = quality and status",
+      "See & touch, COD, returns",
+      "Shopping as pastime, fashion",
+      "Law definitions (consumer, advertiser, service, commodity, provider, trading, misleading ad, standard specifications)",
+      "Prohibitions",
+      "Consumer rights",
+      "Provider obligations"
+     ],
+     "questions": [
+      {
+       "id": "cb5-m1",
+       "type": "mcq",
+       "q": "Why do Arab consumers place importance on brands?",
+       "options": [
+        "Brands offer free delivery",
+        "Brands indicate quality and status",
+        "Brands are cheaper",
+        "Brands are only sold online"
+       ],
+       "answer": 1,
+       "explain": "Brands are trusted for quality, partly due to past low-quality products."
+      },
+      {
+       "id": "cb5-m2",
+       "type": "mcq",
+       "q": "Arab consumers' buying decisions are often influenced by:",
+       "options": [
+        "Government ads",
+        "Social circles (friends and family)",
+        "Product features only",
+        "Online reviews only"
+       ],
+       "answer": 1,
+       "explain": "Recommendations from friends and family hold significant weight."
+      },
+      {
+       "id": "cb5-m3",
+       "type": "mcq",
+       "q": "To sell online to Arab consumers, a company should offer:",
+       "options": [
+        "English-only support",
+        "Only card payment",
+        "No pictures",
+        "Cash on delivery"
+       ],
+       "answer": 3,
+       "explain": "COD, Arabic speakers, high-quality pictures/videos."
+      },
+      {
+       "id": "cb5-m4",
+       "type": "mcq",
+       "q": "'Any natural or legal person who obtains a commodity or service for a consideration or free of charge' defines the:",
+       "options": [
+        "Trader",
+        "Provider",
+        "Consumer",
+        "Advertiser"
+       ],
+       "answer": 2,
+       "explain": "Consumer definition."
+      },
+      {
+       "id": "cb5-m5",
+       "type": "mcq",
+       "q": "'Any natural or legal person trading in a commodity or rendering a service' is the:",
+       "options": [
+        "Consumer",
+        "Provider",
+        "Authority",
+        "Advertiser"
+       ],
+       "answer": 1,
+       "explain": "Provider."
+      },
+      {
+       "id": "cb5-m6",
+       "type": "mcq",
+       "q": "An advertisement that directly or indirectly defrauds the consumer is a:",
+       "options": [
+        "Standard specification",
+        "Comparative ad",
+        "Warning",
+        "Misleading advertisement"
+       ],
+       "answer": 3,
+       "explain": "Misleading advertisement."
+      },
+      {
+       "id": "cb5-m7",
+       "type": "mcq",
+       "q": "Warnings on harmful products must be written in:",
+       "options": [
+        "Any language",
+        "English only",
+        "Arabic and English",
+        "Arabic only"
+       ],
+       "answer": 2,
+       "explain": "Clear warnings in both Arabic and English."
+      },
+      {
+       "id": "cb5-m8",
+       "type": "mcq",
+       "q": "The invoice provided to the consumer must be written legibly in:",
+       "options": [
+        "Arabic",
+        "Any language",
+        "English",
+        "French"
+       ],
+       "answer": 0,
+       "explain": "Provider obligation 5: invoice legibly written in Arabic."
+      },
+      {
+       "id": "cb5-m9",
+       "type": "mcq",
+       "q": "Standard specifications are approved by:",
+       "options": [
+        "The consumer",
+        "The provider",
+        "The Directorate General for Specifications and Measurements (DGSM)",
+        "The advertiser"
+       ],
+       "answer": 2,
+       "explain": "DGSM at the Ministry of Commerce and Industry."
+      },
+      {
+       "id": "cb5-m10",
+       "type": "mcq",
+       "q": "Which is NOT part of 'trading' in the law?",
+       "options": [
+        "Distribution",
+        "Promotion",
+        "Using the product at home",
+        "Storage"
+       ],
+       "answer": 2,
+       "explain": "Trading = sale, purchase, display, production, promotion, transportation, storage, distribution."
+      },
+      {
+       "id": "cb5-t1",
+       "type": "tf",
+       "q": "Many Arabs prefer to see and touch products before buying.",
+       "answer": true,
+       "explain": "Many haven't transitioned to online shopping."
+      },
+      {
+       "id": "cb5-t2",
+       "type": "tf",
+       "q": "Returning products is an old, well-established concept in the Middle East.",
+       "answer": false,
+       "explain": "It is relatively new; many stores don't offer returns."
+      },
+      {
+       "id": "cb5-t3",
+       "type": "tf",
+       "q": "Arabs enjoy shopping as a pastime and may take a long time to decide.",
+       "answer": true,
+       "explain": "Slide 5."
+      },
+      {
+       "id": "cb5-t4",
+       "type": "tf",
+       "q": "All global high-end products automatically have status in the Middle East.",
+       "answer": false,
+       "explain": "Only after being in the market long enough."
+      },
+      {
+       "id": "cb5-t5",
+       "type": "tf",
+       "q": "Advertising goods is allowed without approval from the competent authority.",
+       "answer": false,
+       "explain": "Advertising requires approval."
+      },
+      {
+       "id": "cb5-t6",
+       "type": "tf",
+       "q": "Selling counterfeit or damaged products is prohibited.",
+       "answer": true,
+       "explain": "Prohibited: adulterated, damaged, counterfeit."
+      },
+      {
+       "id": "cb5-t7",
+       "type": "tf",
+       "q": "The consumer has the right to fair compensation for damages from using a product.",
+       "answer": true,
+       "explain": "Consumer right."
+      },
+      {
+       "id": "cb5-t8",
+       "type": "tf",
+       "q": "The provider must take back a defective commodity and refund, replace or repair it.",
+       "answer": true,
+       "explain": "Provider obligation 6."
+      },
+      {
+       "id": "cb5-t9",
+       "type": "tf",
+       "q": "A service under the law can be provided free of charge.",
+       "answer": true,
+       "explain": "'for a consideration or free of charge'."
+      },
+      {
+       "id": "cb5-t10",
+       "type": "tf",
+       "q": "Fashion has little importance in Middle Eastern culture.",
+       "answer": false,
+       "explain": "Fashion holds a significant place, often as a status symbol."
+      },
+      {
+       "id": "cb5-s1",
+       "type": "short",
+       "q": "List four rights of the consumer under the Consumer Protection Law.",
+       "modelAnswer": "Right to correct information; to get an invoice; freedom of choice; guarantee of quality, health and safety; fair compensation for damages; respect for religious values, customs and traditions.",
+       "points": [
+        "Correct information",
+        "Invoice",
+        "Freedom of choice",
+        "Quality, health & safety",
+        "Fair compensation",
+        "Respect religious values"
+       ]
+      },
+      {
+       "id": "cb5-s2",
+       "type": "short",
+       "q": "Mention four obligations of the provider.",
+       "modelAnswer": "Give correct information (price, weight, production and expiry date, materials); transparency and honesty, no misleading publicity; respect religious values and customs; guarantee quality; give a legible invoice in Arabic; take back defective goods and refund, replace or repair.",
+       "points": [
+        "Correct information",
+        "Transparency/no misleading",
+        "Respect values",
+        "Guarantee quality",
+        "Arabic invoice",
+        "Refund/replace/repair"
+       ]
+      },
+      {
+       "id": "cb5-s3",
+       "type": "short",
+       "q": "Define: consumer, provider, misleading advertisement.",
+       "modelAnswer": "Consumer: any natural or legal person who obtains a commodity or service for a consideration or free. Provider: any natural or legal person trading in a commodity or rendering a service to the consumer. Misleading advertisement: any ad that directly or indirectly leads to defrauding the consumer.",
+       "points": [
+        "Consumer",
+        "Provider",
+        "Misleading advertisement"
+       ]
+      },
+      {
+       "id": "cb5-s4",
+       "type": "short",
+       "q": "What can online sellers do to attract Arab consumers who prefer to see and touch products?",
+       "modelAnswer": "Offer cash on delivery (COD), have Arabic-speaking staff, and show high-quality pictures or videos of the product.",
+       "points": [
+        "Cash on delivery",
+        "Arabic speaker",
+        "High-quality pictures/videos"
+       ]
+      },
+      {
+       "id": "cb5-s5",
+       "type": "short",
+       "q": "Mention three prohibitions in the Consumer Protection Law.",
+       "modelAnswer": "Trading without licenses (or without health and safety conditions); advertising without approval; selling illegal, damaged or counterfeit products. Also products causing damage must carry warnings in Arabic and English.",
+       "points": [
+        "Trading without licenses",
+        "Advertising without approval",
+        "Counterfeit/damaged products",
+        "Warnings in Arabic & English"
+       ]
+      },
+      {
+       "id": "cb5-e1",
+       "type": "essay",
+       "q": "Describe the traits and characteristics of the Middle Eastern Arab consumer.",
+       "modelAnswer": "Brands are indicators of quality and status, trusted due to past low-quality products; products must be established in the market to become status symbols. Decisions are influenced by social circles — recommendations from friends and family. Many prefer to see and touch products; many haven't moved to online shopping, so sellers offer COD, Arabic speakers and quality pictures/videos. Returns are a new concept, so customers are cautious with big purchases. They enjoy shopping as a pastime and take time to decide. Fashion is significant as a status symbol.",
+       "points": [
+        "Brands = quality and status",
+        "Must be established in market",
+        "Social circles influence",
+        "See and touch / COD",
+        "Returns are new",
+        "Shopping as pastime",
+        "Fashion as status"
+       ]
+      },
+      {
+       "id": "cb5-e2",
+       "type": "essay",
+       "q": "Explain consumer rights and provider obligations under the Consumer Protection Law.",
+       "modelAnswer": "Consumer rights: correct information, invoice, freedom of choice, guaranteed quality, health and safety, fair compensation for damages, respect for religious values and traditions. Provider obligations: give correct information (price, weight, production/expiry dates, components); transparency and no misleading publicity; respect religious values and customs; guarantee quality; provide a legible Arabic invoice; take back defective goods and refund, replace or repair.",
+       "points": [
+        "At least 4 consumer rights",
+        "At least 4 provider obligations",
+        "Clear organization (two parts)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "name": "Introduction to Selling",
+   "examDate": "2026-12-08T11:00:00+04:00",
+   "chapters": [
+    {
+     "id": "sell1",
+     "title": "Chapter 1: Foundation of Selling",
+     "topics": [
+      "What is selling",
+      "Why sell",
+      "Sales vs marketing",
+      "Need for a sales organisation",
+      "Importance of sales",
+      "7 features of selling",
+      "Scope (4 activities)",
+      "Types by place + 4 types of selling",
+      "6 selling tasks",
+      "Customer vs consumer",
+      "Personal vs organisational",
+      "5 types of customers"
+     ],
+     "questions": [
+      {
+       "id": "sell1-m1",
+       "type": "mcq",
+       "q": "Buying petrol when the tank is empty is an example of selling that needs:",
+       "options": [
+        "A demonstration",
+        "No persuasion",
+        "A team of salespeople",
+        "A lot of persuasion"
+       ],
+       "answer": 1,
+       "explain": "Petrol = urgent need, no persuasion. A car = big spend, a salesperson helps."
+      },
+      {
+       "id": "sell1-m2",
+       "type": "mcq",
+       "q": "Which statement describes SALES (not marketing)?",
+       "options": [
+        "Chooses which customers to target",
+        "Shapes products, prices and messages",
+        "Sell what's in stock, focus on this week/month/quarter",
+        "Looks from the customer back to the company"
+       ],
+       "answer": 2,
+       "explain": "Sales: sell what's in stock, company → customers, short-term, objections, prices, orders."
+      },
+      {
+       "id": "sell1-m3",
+       "type": "mcq",
+       "q": "In the hunter picture, marketing:",
+       "options": [
+        "Does the hunting today",
+        "Delivers the product",
+        "Collects the money",
+        "Shows where to hunt and supplies the ammunition"
+       ],
+       "answer": 3,
+       "explain": "Sales does the hunting today."
+      },
+      {
+       "id": "sell1-m4",
+       "type": "mcq",
+       "q": "A producer selling straight to consumers through online, TV, direct mail or network marketing is:",
+       "options": [
+        "Relationship selling",
+        "Direct selling",
+        "Team selling",
+        "Partnership selling"
+       ],
+       "answer": 1,
+       "explain": "Direct selling."
+      },
+      {
+       "id": "sell1-m5",
+       "type": "mcq",
+       "q": "Every Eid a car dealer sends a greeting and a free car-wash coupon to an old customer. This is:",
+       "options": [
+        "Team selling",
+        "Direct selling",
+        "Partnership selling",
+        "Relationship selling"
+       ],
+       "answer": 3,
+       "explain": "Caring for the customer over time, even with no sale."
+      },
+      {
+       "id": "sell1-m6",
+       "type": "mcq",
+       "q": "Salesperson, engineer and accountant go together to sell a coffee machine to a hotel. This is:",
+       "options": [
+        "Team selling",
+        "Trade selling",
+        "Partnership selling",
+        "Direct selling"
+       ],
+       "answer": 0,
+       "explain": "Several departments sell together."
+      },
+      {
+       "id": "sell1-m7",
+       "type": "mcq",
+       "q": "A rep visits doctors to build goodwill and educate them about a new CT scanner. This selling task is:",
+       "options": [
+        "Technical",
+        "Creative",
+        "Missionary",
+        "Trade"
+       ],
+       "answer": 2,
+       "explain": "Missionary: builds goodwill and educates."
+      },
+      {
+       "id": "sell1-m8",
+       "type": "mcq",
+       "q": "Turning non-users into users, e.g. winning buyers who prefer a rival, is:",
+       "options": [
+        "Developmental",
+        "Trade",
+        "Missionary",
+        "Consultative"
+       ],
+       "answer": 0,
+       "explain": "Developmental selling."
+      },
+      {
+       "id": "sell1-m9",
+       "type": "mcq",
+       "q": "A mother buys baby food for her baby. The baby is the:",
+       "options": [
+        "Buyer",
+        "Client",
+        "Consumer",
+        "Customer"
+       ],
+       "answer": 2,
+       "explain": "Customer buys (mother), consumer uses (baby)."
+      },
+      {
+       "id": "sell1-m10",
+       "type": "mcq",
+       "q": "Which type of customer is MOST likely to buy?",
+       "options": [
+        "Impulse",
+        "Wandering",
+        "Loyal",
+        "Discount"
+       ],
+       "answer": 2,
+       "explain": "Order: loyal, discount, impulse, need-based, wandering (least)."
+      },
+      {
+       "id": "sell1-t1",
+       "type": "tf",
+       "q": "A small firm usually does not need a sales organisation; the owner sells himself.",
+       "answer": true,
+       "explain": "Growing firms need one when markets extend, production grows and competition gets stronger."
+      },
+      {
+       "id": "sell1-t2",
+       "type": "tf",
+       "q": "Only the sales department brings money (revenue) into the business.",
+       "answer": true,
+       "explain": "Importance of sales."
+      },
+      {
+       "id": "sell1-t3",
+       "type": "tf",
+       "q": "Selling is manipulative; its aim is to push products.",
+       "answer": false,
+       "explain": "Selling is informative, not manipulative; it aims to solve customers' problems."
+      },
+      {
+       "id": "sell1-t4",
+       "type": "tf",
+       "q": "Selling happens only in shops.",
+       "answer": false,
+       "explain": "Feature 6: selling happens anywhere people meet, directly or through middlemen."
+      },
+      {
+       "id": "sell1-t5",
+       "type": "tf",
+       "q": "Cars and electronics are sold in selected outlets where staff need deep product knowledge.",
+       "answer": true,
+       "explain": "Types of selling by place."
+      },
+      {
+       "id": "sell1-t6",
+       "type": "tf",
+       "q": "In partnership selling, buyer and seller plan together and share information for mutual benefit.",
+       "answer": true,
+       "explain": "Partnership selling."
+      },
+      {
+       "id": "sell1-t7",
+       "type": "tf",
+       "q": "A consumer always pays the price.",
+       "answer": false,
+       "explain": "The customer always pays; the consumer may not (gifts, children)."
+      },
+      {
+       "id": "sell1-t8",
+       "type": "tf",
+       "q": "A school buying boards, chalk and computers is an organisational consumer.",
+       "answer": true,
+       "explain": "Organisational consumers buy to resell or run an organisation."
+      },
+      {
+       "id": "sell1-t9",
+       "type": "tf",
+       "q": "Replacing a loyal customer can take up to five times more work than keeping one.",
+       "answer": true,
+       "explain": "From the 'Remember' slide."
+      },
+      {
+       "id": "sell1-t10",
+       "type": "tf",
+       "q": "Consultative selling means learning the customer's needs first and then tailoring, like a tailor or barber.",
+       "answer": true,
+       "explain": "Consultative selling task."
+      },
+      {
+       "id": "sell1-s1",
+       "type": "short",
+       "q": "List the seven features (characteristics) of selling.",
+       "modelAnswer": "Makes a deal possible; communicates; finds needs; solves buying problems; creates desire; happens anywhere; helps the economy.",
+       "points": [
+        "Makes a deal possible",
+        "Communicates",
+        "Finds needs",
+        "Solves buying problems",
+        "Creates desire",
+        "Happens anywhere",
+        "Helps the economy"
+       ]
+      },
+      {
+       "id": "sell1-s2",
+       "type": "short",
+       "q": "Mention the four activities in the scope of selling.",
+       "modelAnswer": "1) Generate sales (plan, present, handle objections, close, deliver, collect). 2) Serve customers (advice, repairs, stock checks, display help). 3) Manage competitors (information on rivals, know your product and customers). 4) Professional development (sales meetings, training, updating skills).",
+       "points": [
+        "Generate sales",
+        "Serve customers",
+        "Manage competitors",
+        "Professional development"
+       ]
+      },
+      {
+       "id": "sell1-s3",
+       "type": "short",
+       "q": "List the six types of selling tasks.",
+       "modelAnswer": "Missionary, technical, creative, trade, consultative, developmental.",
+       "points": [
+        "Missionary",
+        "Technical",
+        "Creative",
+        "Trade",
+        "Consultative",
+        "Developmental"
+       ]
+      },
+      {
+       "id": "sell1-s4",
+       "type": "short",
+       "q": "Give three differences between a customer and a consumer.",
+       "modelAnswer": "Role: customer buys, consumer uses. Also called: customer = buyer/client, consumer = end user. Who: customer is a person or business, consumer is a person, family or group. Pays: customer always pays, consumer may not. Purpose: customer for own use, resale or adding value; consumer for own use only.",
+       "points": [
+        "Buys vs uses",
+        "Buyer/client vs end user",
+        "Always pays vs may not pay",
+        "Purpose"
+       ]
+      },
+      {
+       "id": "sell1-s5",
+       "type": "short",
+       "q": "Mention the five types of customers.",
+       "modelAnswer": "Loyal, discount, impulse, need-based, wandering (potential).",
+       "points": [
+        "Loyal",
+        "Discount",
+        "Impulse",
+        "Need-based",
+        "Wandering"
+       ]
+      },
+      {
+       "id": "sell1-e1",
+       "type": "essay",
+       "q": "Explain the four types of selling with an example for each.",
+       "modelAnswer": "Direct selling: the producer sells straight to the consumer (online, TV, direct mail, network marketing) — e.g. a person selling homemade chocolate only on Instagram. Relationship selling: building ties by caring for customer needs over time, may not lead to a sale — e.g. a car dealer sends Eid greetings and a free car-wash coupon. Partnership selling: buyer and seller plan together and share information for mutual benefit — e.g. a hospital and a medical supplier planning a custom package. Team selling: people from sales and other departments sell together towards one goal — e.g. sales, IT and customer service together for a university contract.",
+       "points": [
+        "Direct + example",
+        "Relationship + example",
+        "Partnership + example",
+        "Team + example"
+       ]
+      },
+      {
+       "id": "sell1-e2",
+       "type": "essay",
+       "q": "Compare sales and marketing, and explain the importance of sales for a business.",
+       "modelAnswer": "Sales: 'sell what's in stock', looks from the company out to customers, short-term focus (week, month, quarter), handles objections, prices and orders. Marketing: aligns with customers now and in the future, looks from the customer back to the company, chooses target customers and shapes products, prices and messages. Hunter picture: marketing shows where to hunt and supplies ammunition; sales hunts today. Importance: no sales, no business — if products aren't sold the business closes. Only the sales department brings revenue; however good production, technology, finance and management are, without sales everything else is useless.",
+       "points": [
+        "Sales characteristics",
+        "Marketing characteristics",
+        "Hunter picture",
+        "No sales = business closes",
+        "Only sales brings revenue"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sell2",
+     "title": "Chapter 2: Knowledge Required for a Salesperson",
+     "topics": [
+      "Salesmanship definition",
+      "4 layers: industry, company, products, customers",
+      "Industry: definition + 5 things + sources",
+      "Company: key people, mission, product line, pricing, distribution, production",
+      "Product: 7 things",
+      "Features into benefits",
+      "5 customer types & approaches",
+      "6 benefits of customer knowledge",
+      "Up-selling vs cross-selling",
+      "4 benefits of good knowledge"
+     ],
+     "questions": [
+      {
+       "id": "sell2-m1",
+       "type": "mcq",
+       "q": "Salesmanship is best described as:",
+       "options": [
+        "The art and science of persuading customers",
+        "Only taking orders",
+        "Advertising on TV",
+        "The science of production"
+       ],
+       "answer": 0,
+       "explain": "Uses techniques, strategies and people skills to influence the decision and close a sale."
+      },
+      {
+       "id": "sell2-m2",
+       "type": "mcq",
+       "q": "Which knowledge is compared to the foundation of a building?",
+       "options": [
+        "Company knowledge",
+        "Industry knowledge",
+        "Customer knowledge",
+        "Product knowledge"
+       ],
+       "answer": 1,
+       "explain": "You can't see it, but everything stands on it."
+      },
+      {
+       "id": "sell2-m3",
+       "type": "mcq",
+       "q": "'A group of manufacturers or businesses that produce similar kinds of goods or services' is:",
+       "options": [
+        "An industry",
+        "A product line",
+        "A company",
+        "A market"
+       ],
+       "answer": 0,
+       "explain": "Examples: textile, ready-made garments, tourism, automobile."
+      },
+      {
+       "id": "sell2-m4",
+       "type": "mcq",
+       "q": "Net price equals:",
+       "options": [
+        "List price + discounts",
+        "List price − discounts",
+        "List price + transport",
+        "Cost + profit"
+       ],
+       "answer": 1,
+       "explain": "List price − discounts = net price."
+      },
+      {
+       "id": "sell2-m5",
+       "type": "mcq",
+       "q": "A document that explains how to operate and maintain a product is a:",
+       "options": [
+        "Retail survey",
+        "Brochure",
+        "Trade journal",
+        "Manual"
+       ],
+       "answer": 3,
+       "explain": "Brochure introduces the company/products; manual = operation and maintenance."
+      },
+      {
+       "id": "sell2-m6",
+       "type": "mcq",
+       "q": "Suggesting a Pro model instead of a basic phone is:",
+       "options": [
+        "Down-selling",
+        "Up-selling",
+        "Cross-selling",
+        "Trade selling"
+       ],
+       "answer": 1,
+       "explain": "Up-selling = better, higher-end version."
+      },
+      {
+       "id": "sell2-m7",
+       "type": "mcq",
+       "q": "Suggesting a cover, charger and earphones with a phone is:",
+       "options": [
+        "Cross-selling",
+        "Missionary selling",
+        "Up-selling",
+        "Order taking"
+       ],
+       "answer": 0,
+       "explain": "Cross-selling = related, complementary items."
+      },
+      {
+       "id": "sell2-m8",
+       "type": "mcq",
+       "q": "How should a salesperson serve an impulsive customer?",
+       "options": [
+        "Explain the discount offer",
+        "Short, quick answers",
+        "Ignore him",
+        "Long detailed explanation"
+       ],
+       "answer": 1,
+       "explain": "Impulsive customers decide instantly."
+      },
+      {
+       "id": "sell2-m9",
+       "type": "mcq",
+       "q": "For a loyal customer, the salesperson should:",
+       "options": [
+        "Show how to use the product",
+        "Give short answers",
+        "Thank them and use them as case studies",
+        "Explain the offer"
+       ],
+       "answer": 2,
+       "explain": "Loyal: thank them; use as case studies."
+      },
+      {
+       "id": "sell2-m10",
+       "type": "mcq",
+       "q": "Which is NOT one of the four benefits of good knowledge?",
+       "options": [
+        "Satisfied customers",
+        "Self-confidence",
+        "More sales",
+        "Higher salary for managers"
+       ],
+       "answer": 3,
+       "explain": "Benefits: self-confidence, satisfied customers, more sales, better position over competitors."
+      },
+      {
+       "id": "sell2-t1",
+       "type": "tf",
+       "q": "Salespeople are born, not made.",
+       "answer": false,
+       "explain": "Salespeople are made, not born."
+      },
+      {
+       "id": "sell2-t2",
+       "type": "tf",
+       "q": "Trade journals, private research reports, retail surveys and company websites are sources of industry knowledge.",
+       "answer": true,
+       "explain": "Where to find industry information."
+      },
+      {
+       "id": "sell2-t3",
+       "type": "tf",
+       "q": "A salesperson sells the company's name too, not just the product.",
+       "answer": true,
+       "explain": "Knowledge of company."
+      },
+      {
+       "id": "sell2-t4",
+       "type": "tf",
+       "q": "Visiting the factory gives first-hand facts about the production process.",
+       "answer": true,
+       "explain": "Production process knowledge."
+      },
+      {
+       "id": "sell2-t5",
+       "type": "tf",
+       "q": "Information about present buyers can be found in the company's sales records.",
+       "answer": true,
+       "explain": "New buyers: explore segments."
+      },
+      {
+       "id": "sell2-t6",
+       "type": "tf",
+       "q": "Feature 'warranty' becomes the benefit 'fixed or replaced if it fails'.",
+       "answer": true,
+       "explain": "Turning features into benefits."
+      },
+      {
+       "id": "sell2-t7",
+       "type": "tf",
+       "q": "Knowing a customer's buying power helps set the right price.",
+       "answer": true,
+       "explain": "Benefits of customer knowledge."
+      },
+      {
+       "id": "sell2-t8",
+       "type": "tf",
+       "q": "A salesperson should attack the market leader's prices without studying them.",
+       "answer": false,
+       "explain": "He should know the leader's prices to stay competitive."
+      },
+      {
+       "id": "sell2-t9",
+       "type": "tf",
+       "q": "For a new customer who just bought, the salesperson should show how to use the product.",
+       "answer": true,
+       "explain": "New customer approach."
+      },
+      {
+       "id": "sell2-t10",
+       "type": "tf",
+       "q": "Satisfied customers re-order and recommend the salesperson.",
+       "answer": true,
+       "explain": "The knowledge cycle."
+      },
+      {
+       "id": "sell2-s1",
+       "type": "short",
+       "q": "What are the five things a salesperson should know about his industry?",
+       "modelAnswer": "History of the industry; other players (number of firms and market share); rival products (strong and weak points); the market leader's prices; promotions (gift and reward schemes of the company and rivals).",
+       "points": [
+        "History",
+        "Other players",
+        "Rival products",
+        "Leader's prices",
+        "Promotions"
+       ]
+      },
+      {
+       "id": "sell2-s2",
+       "type": "short",
+       "q": "List the seven things to know about every product.",
+       "modelAnswer": "Variants; prices; promotional schemes; payment and stock; operation and use; customer service (warranty); new models.",
+       "points": [
+        "Variants",
+        "Prices",
+        "Promotional schemes",
+        "Payment & stock",
+        "Operation & use",
+        "Customer service",
+        "New models"
+       ]
+      },
+      {
+       "id": "sell2-s3",
+       "type": "short",
+       "q": "Differentiate between up-selling and cross-selling with examples.",
+       "modelAnswer": "Up-selling: suggesting a better, higher-end version of the same product — basic phone → Pro model. Cross-selling: suggesting related or complementary items — phone + cover + charger + earphones.",
+       "points": [
+        "Up-selling definition",
+        "Up-selling example",
+        "Cross-selling definition",
+        "Cross-selling example"
+       ]
+      },
+      {
+       "id": "sell2-s4",
+       "type": "short",
+       "q": "Mention the five customer types and how to approach each.",
+       "modelAnswer": "Potential: showed interest — nurture, offer help anytime. New: just bought — show how to use it. Impulsive: decides instantly — short, quick answers. Discount: wants a deal — explain the offer, add value. Loyal: keeps coming back — thank them, use as case studies.",
+       "points": [
+        "Potential",
+        "New",
+        "Impulsive",
+        "Discount",
+        "Loyal"
+       ]
+      },
+      {
+       "id": "sell2-s5",
+       "type": "short",
+       "q": "What are the four benefits of good knowledge for a salesperson?",
+       "modelAnswer": "Self-confidence, satisfied customers, more sales, and a better position (edge) over competitors.",
+       "points": [
+        "Self-confidence",
+        "Satisfied customers",
+        "More sales",
+        "Edge over rivals"
+       ]
+      },
+      {
+       "id": "sell2-e1",
+       "type": "essay",
+       "q": "Explain the knowledge a salesperson needs about his company.",
+       "modelAnswer": "Key people: president, vice presidents, treasurer, secretary, general manager, board of directors and duties — learned from literature, orientation and training. Mission, vision and policies: origin and growth, distribution and promotion policies — gives confidence. Product line: brochures, manuals, training. Pricing and promotion policy: list price and net price, discounts, credit policy. Distribution policy: outlets, transport charges, free shipping. Production process: visit the factory, know materials, build an environment-friendly image. Example: we trust a car because of the brand, the company's reputation and promised servicing.",
+       "points": [
+        "Key people",
+        "Mission, vision & policies",
+        "Product line",
+        "Pricing & promotion policy",
+        "Distribution policy",
+        "Production process"
+       ]
+      },
+      {
+       "id": "sell2-e2",
+       "type": "essay",
+       "q": "Explain why customer knowledge helps the salesperson and the firm.",
+       "modelAnswer": "1) Market segments: group customers and send each group the right message. 2) New prospects: picture the ideal customer before searching (income, job, city/village). 3) Buying power: know what each customer can afford to set the right price. 4) Customisation: adapt products to age and gender. 5) Up- and cross-selling: suggest better or related products. 6) Better service: learn what they buy, why and their problems; feedback keeps customers.",
+       "points": [
+        "Market segments",
+        "New prospects",
+        "Buying power",
+        "Customisation",
+        "Up- & cross-selling",
+        "Better service"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sell3",
+     "title": "Chapter 3: Skills in Selling",
+     "topics": [
+      "Hard vs soft skills (table)",
+      "8 hard skills in sales",
+      "Soft skills: communication, negotiation, influencing, EQ, grooming",
+      "4 ways of communication",
+      "Communication process",
+      "6 negotiation skills",
+      "6 influencing skills",
+      "EQ – 6 points",
+      "Grooming & etiquette"
+     ],
+     "questions": [
+      {
+       "id": "sell3-m1",
+       "type": "mcq",
+       "q": "Hard skills are:",
+       "options": [
+        "Learned only from real life",
+        "Teachable, measurable and task-specific",
+        "Related to EQ",
+        "Personal qualities, hard to measure"
+       ],
+       "answer": 1,
+       "explain": "Hard skills = IQ, left brain."
+      },
+      {
+       "id": "sell3-m2",
+       "type": "mcq",
+       "q": "Which is a soft skill?",
+       "options": [
+        "Accounting",
+        "Maths",
+        "Typing",
+        "Empathy"
+       ],
+       "answer": 3,
+       "explain": "Soft: communication, teamwork, empathy, negotiation, leadership."
+      },
+      {
+       "id": "sell3-m3",
+       "type": "mcq",
+       "q": "Soft skills are linked to:",
+       "options": [
+        "Accounting",
+        "Typing speed",
+        "IQ, left brain",
+        "EQ, right brain"
+       ],
+       "answer": 3,
+       "explain": "Soft skills = EQ, right brain, emotional centre."
+      },
+      {
+       "id": "sell3-m4",
+       "type": "mcq",
+       "q": "Tone, eye contact and body language are:",
+       "options": [
+        "Non-verbal communication",
+        "Written communication",
+        "Conflict management",
+        "Verbal communication"
+       ],
+       "answer": 0,
+       "explain": "Non-verbal often says more than words."
+      },
+      {
+       "id": "sell3-m5",
+       "type": "mcq",
+       "q": "Communication is complete when:",
+       "options": [
+        "The customer buys",
+        "The salesperson speaks",
+        "The message is sent",
+        "The receiver understands it the same way (feedback)"
+       ],
+       "answer": 3,
+       "explain": "It works only when the customer understands."
+      },
+      {
+       "id": "sell3-m6",
+       "type": "mcq",
+       "q": "In the negotiation step 'Propose', terms should be stated as:",
+       "options": [
+        "Jokes",
+        "Threats",
+        "Facts",
+        "Questions"
+       ],
+       "answer": 2,
+       "explain": "E.g. 'This discount on the AC is only available for five days.'"
+      },
+      {
+       "id": "sell3-m7",
+       "type": "mcq",
+       "q": "The goal of negotiation is:",
+       "options": [
+        "Buyer wins",
+        "No deal",
+        "Win–win",
+        "Seller wins"
+       ],
+       "answer": 2,
+       "explain": "Meet in the middle; each gives a little."
+      },
+      {
+       "id": "sell3-m8",
+       "type": "mcq",
+       "q": "Staying calm in any situation is which EQ point?",
+       "options": [
+        "Self-regulation",
+        "Empathy",
+        "Social skills",
+        "Self-awareness"
+       ],
+       "answer": 0,
+       "explain": "Self-regulation."
+      },
+      {
+       "id": "sell3-m9",
+       "type": "mcq",
+       "q": "Influencing is built on trust and combines:",
+       "options": [
+        "Typing and writing",
+        "Accounting and maths",
+        "Persuading and negotiating",
+        "Dress and hygiene"
+       ],
+       "answer": 2,
+       "explain": "Influencing = persuading + negotiating."
+      },
+      {
+       "id": "sell3-m10",
+       "type": "mcq",
+       "q": "Who said 'If you communicate skillfully, you can work miracles'?",
+       "options": [
+        "Rogers",
+        "Kotler",
+        "Schiffman",
+        "Jim Rohn"
+       ],
+       "answer": 3,
+       "explain": "Jim Rohn."
+      },
+      {
+       "id": "sell3-t1",
+       "type": "tf",
+       "q": "Typing speed is a soft skill.",
+       "answer": false,
+       "explain": "It is a hard skill: teachable and measurable."
+      },
+      {
+       "id": "sell3-t2",
+       "type": "tf",
+       "q": "Soft skills are hard to measure.",
+       "answer": true,
+       "explain": "Hard skills can be tested; soft skills are hard to measure."
+      },
+      {
+       "id": "sell3-t3",
+       "type": "tf",
+       "q": "If there is no conflict, there is nothing to negotiate.",
+       "answer": true,
+       "explain": "Negotiation slide."
+      },
+      {
+       "id": "sell3-t4",
+       "type": "tf",
+       "q": "Saying please, thank you and sorry is part of conflict management.",
+       "answer": true,
+       "explain": "Be kind and respectful."
+      },
+      {
+       "id": "sell3-t5",
+       "type": "tf",
+       "q": "Poor writing looks unprofessional.",
+       "answer": true,
+       "explain": "Written communication."
+      },
+      {
+       "id": "sell3-t6",
+       "type": "tf",
+       "q": "Clients often judge the product by how the salesperson looks and behaves.",
+       "answer": true,
+       "explain": "You are the packaging of the product."
+      },
+      {
+       "id": "sell3-t7",
+       "type": "tf",
+       "q": "In a meeting the salesperson should keep the phone ringing loudly to look busy.",
+       "answer": false,
+       "explain": "Phone on silent; talk business."
+      },
+      {
+       "id": "sell3-t8",
+       "type": "tf",
+       "q": "Empathy and social awareness belong to 'managing others' in EQ.",
+       "answer": true,
+       "explain": "Managing others: empathy, social awareness, social skills."
+      },
+      {
+       "id": "sell3-t9",
+       "type": "tf",
+       "q": "Hard skills are learned through schools, centres, books and tutors.",
+       "answer": true,
+       "explain": "Side-by-side table."
+      },
+      {
+       "id": "sell3-t10",
+       "type": "tf",
+       "q": "Being over-dressed is always better than being under-dressed.",
+       "answer": false,
+       "explain": "Not over- or under-dressed."
+      },
+      {
+       "id": "sell3-s1",
+       "type": "short",
+       "q": "Give three differences between hard skills and soft skills.",
+       "modelAnswer": "How gained: education/training vs experience with people. Measured: hard can be tested, soft hard to measure. Used in: specific tasks vs every role. Learned at: schools and books vs real life and feedback. Needed for: job qualifications vs relationships and teamwork.",
+       "points": [
+        "How gained",
+        "Measured or not",
+        "Used in",
+        "Learned at",
+        "Needed for"
+       ]
+      },
+      {
+       "id": "sell3-s2",
+       "type": "short",
+       "q": "List the four ways we communicate.",
+       "modelAnswer": "Written, verbal, non-verbal, conflict management.",
+       "points": [
+        "Written",
+        "Verbal",
+        "Non-verbal",
+        "Conflict management"
+       ]
+      },
+      {
+       "id": "sell3-s3",
+       "type": "short",
+       "q": "List the six skills of a good negotiator.",
+       "modelAnswer": "Prepare, discuss, listen, propose, stay calm, solve.",
+       "points": [
+        "Prepare",
+        "Discuss",
+        "Listen",
+        "Propose",
+        "Stay calm",
+        "Solve"
+       ]
+      },
+      {
+       "id": "sell3-s4",
+       "type": "short",
+       "q": "Mention four elements of personal grooming and etiquette.",
+       "modelAnswer": "Dress right (neat, clean, ironed; not over/under-dressed); appearance (tidy, matching accessories); hygiene (clean hair, mouth freshener); social codes (eye contact, treat everyone equally, phone on silent, talk business).",
+       "points": [
+        "Dress right",
+        "Appearance",
+        "Hygiene",
+        "Social codes"
+       ]
+      },
+      {
+       "id": "sell3-s5",
+       "type": "short",
+       "q": "List the six points of emotional intelligence.",
+       "modelAnswer": "Managing myself: self-awareness, self-regulation, self-management. Managing others: empathy, social awareness, social skills.",
+       "points": [
+        "Self-awareness",
+        "Self-regulation",
+        "Self-management",
+        "Empathy",
+        "Social awareness",
+        "Social skills"
+       ]
+      },
+      {
+       "id": "sell3-e1",
+       "type": "essay",
+       "q": "Explain the steps (skills) of negotiation with an example.",
+       "modelAnswer": "Negotiation is bargaining until both sides accept — win-win, each gives a little. 1) Prepare: know the buyer's goals, budget, likes. 2) Discuss: learn their views and intentions. 3) Listen: find where you can compromise. 4) Propose: state terms as facts — 'This discount on the AC is only available for five days.' 5) Stay calm: keep emotions in check. 6) Solve: offer options and end the stalemate.",
+       "points": [
+        "Definition / win-win",
+        "Prepare",
+        "Discuss",
+        "Listen",
+        "Propose + example",
+        "Stay calm",
+        "Solve"
+       ]
+      },
+      {
+       "id": "sell3-e2",
+       "type": "essay",
+       "q": "Explain communication skills in selling and how the communication process works.",
+       "modelAnswer": "Four ways: written (clear, short, organised), verbal (clear and brief, face to face or phone), non-verbal (tone, eye contact, body language), conflict management (please, thank you, sorry). Process: sender (salesperson) → message (words + body language) → receiver (customer) → feedback (did they understand the same way?). Communication works only when the customer understands. Salesperson must listen, read and speak well. Jim Rohn: skilful communication works miracles; good communication keeps customers coming back.",
+       "points": [
+        "4 ways of communication",
+        "Sender, message, receiver",
+        "Feedback",
+        "Listen, read, speak",
+        "Importance in sales"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sell4",
+     "title": "Chapter 4: Seven Steps of the Sales Process",
+     "topics": [
+      "7 steps in order",
+      "Prospecting & qualified prospect (4)",
+      "Pre-approach & sources of prospects",
+      "Approach: 7 ways to open",
+      "Presentation & 5 senses",
+      "Handling objections: 6 methods + rules",
+      "Closing: signals, trial close, close",
+      "Follow-up"
+     ],
+     "questions": [
+      {
+       "id": "sell4-m1",
+       "type": "mcq",
+       "q": "What is the correct order of the first three steps?",
+       "options": [
+        "Pre-approach, approach, prospecting",
+        "Approach, prospecting, pre-approach",
+        "Prospecting, approach, presentation",
+        "Prospecting, pre-approach, approach"
+       ],
+       "answer": 3,
+       "explain": "Prospecting → pre-approach → approach → presentation → objections → closing → follow-up."
+      },
+      {
+       "id": "sell4-m2",
+       "type": "mcq",
+       "q": "A qualified prospect has a need, is willing, can afford it and:",
+       "options": [
+        "Lives nearby",
+        "Is a loyal customer",
+        "Has authority to decide",
+        "Has a credit card"
+       ],
+       "answer": 2,
+       "explain": "Need, willing, can afford, authority."
+      },
+      {
+       "id": "sell4-m3",
+       "type": "mcq",
+       "q": "Knocking on doors to find prospects is called:",
+       "options": [
+        "Centre of influence",
+        "Observation",
+        "Cold canvassing",
+        "Spotters"
+       ],
+       "answer": 2,
+       "explain": "Cold canvassing."
+      },
+      {
+       "id": "sell4-m4",
+       "type": "mcq",
+       "q": "'Yes, it costs more — but it lasts longer.' Which method is this?",
+       "options": [
+        "Boomerang",
+        "Question",
+        "Denial",
+        "Yes, but…"
+       ],
+       "answer": 3,
+       "explain": "Agree first, then gently answer."
+      },
+      {
+       "id": "sell4-m5",
+       "type": "mcq",
+       "q": "'Busy? That's why it saves you time.' Which method?",
+       "options": [
+        "Denial",
+        "Failure to hear",
+        "Boomerang",
+        "Counterbalance"
+       ],
+       "answer": 2,
+       "explain": "Turns the objection into a reason to buy."
+      },
+      {
+       "id": "sell4-m6",
+       "type": "mcq",
+       "q": "'Actually, delivery is free.' corrects a wrong idea. This is:",
+       "options": [
+        "Denial",
+        "Yes, but…",
+        "Question",
+        "Counterbalance"
+       ],
+       "answer": 0,
+       "explain": "Denial = politely correct a wrong idea."
+      },
+      {
+       "id": "sell4-m7",
+       "type": "mcq",
+       "q": "'Which colour do you prefer?' is an example of:",
+       "options": [
+        "Trial close",
+        "Approach",
+        "Prospecting",
+        "Follow-up"
+       ],
+       "answer": 0,
+       "explain": "Trial close; try up to five."
+      },
+      {
+       "id": "sell4-m8",
+       "type": "mcq",
+       "q": "Only about what % of dissatisfied customers come back?",
+       "options": [
+        "10%",
+        "75%",
+        "25%",
+        "50%"
+       ],
+       "answer": 0,
+       "explain": "10%; the rest may speak badly of you."
+      },
+      {
+       "id": "sell4-m9",
+       "type": "mcq",
+       "q": "Clubs and associations as a source of prospects are called:",
+       "options": [
+        "Retailers",
+        "Company records",
+        "Spotters",
+        "Centre of influence"
+       ],
+       "answer": 3,
+       "explain": "Centre of influence."
+      },
+      {
+       "id": "sell4-m10",
+       "type": "mcq",
+       "q": "In the presentation, free samples appeal to which sense?",
+       "options": [
+        "Taste",
+        "Sight",
+        "Touch",
+        "Hearing"
+       ],
+       "answer": 0,
+       "explain": "Appeal to all five senses."
+      },
+      {
+       "id": "sell4-t1",
+       "type": "tf",
+       "q": "An objection is a sign of interest.",
+       "answer": true,
+       "explain": "The prospect wants more information or reassurance."
+      },
+      {
+       "id": "sell4-t2",
+       "type": "tf",
+       "q": "A salesperson should argue with the prospect to win the objection.",
+       "answer": false,
+       "explain": "Don't argue, rush, over-answer, or debate."
+      },
+      {
+       "id": "sell4-t3",
+       "type": "tf",
+       "q": "Surprise visits are recommended in the approach step.",
+       "answer": false,
+       "explain": "No surprise visits; meet in quiet (slack) hours."
+      },
+      {
+       "id": "sell4-t4",
+       "type": "tf",
+       "q": "In the presentation the salesperson should never attack a competitor's product.",
+       "answer": true,
+       "explain": "Tip from the book."
+      },
+      {
+       "id": "sell4-t5",
+       "type": "tf",
+       "q": "Asking about price or delivery can be a buying signal.",
+       "answer": true,
+       "explain": "Signals: handles product, no more questions, asks about price/delivery, reaches for wallet."
+      },
+      {
+       "id": "sell4-t6",
+       "type": "tf",
+       "q": "Follow-up reduces post-purchase dissonance.",
+       "answer": true,
+       "explain": "It reduces the buyer's worry after purchase."
+      },
+      {
+       "id": "sell4-t7",
+       "type": "tf",
+       "q": "Failure to hear means letting a minor comment pass.",
+       "answer": true,
+       "explain": "Keep the talk on the main points."
+      },
+      {
+       "id": "sell4-t8",
+       "type": "tf",
+       "q": "Prospecting means following up with customers after the sale.",
+       "answer": false,
+       "explain": "Prospecting = finding and qualifying potential customers."
+      },
+      {
+       "id": "sell4-t9",
+       "type": "tf",
+       "q": "Spotters are paid or friendly lead-givers.",
+       "answer": true,
+       "explain": "Sources of prospects."
+      },
+      {
+       "id": "sell4-t10",
+       "type": "tf",
+       "q": "When you don't know the answer to an objection, you should find out rather than guess.",
+       "answer": true,
+       "explain": "Rules: find out if you don't know."
+      },
+      {
+       "id": "sell4-s1",
+       "type": "short",
+       "q": "List the seven steps of the sales process in order.",
+       "modelAnswer": "Prospecting, pre-approach, approach, presentation, handling objections, closing, follow-up.",
+       "points": [
+        "Prospecting",
+        "Pre-approach",
+        "Approach",
+        "Presentation",
+        "Objections",
+        "Closing",
+        "Follow-up"
+       ]
+      },
+      {
+       "id": "sell4-s2",
+       "type": "short",
+       "q": "Mention the seven ways to open (approach) a prospect.",
+       "modelAnswer": "Introductory, reference, customer benefit, compliment, interactive, dramatic, sample.",
+       "points": [
+        "Introductory",
+        "Reference",
+        "Customer benefit",
+        "Compliment",
+        "Interactive",
+        "Dramatic",
+        "Sample"
+       ]
+      },
+      {
+       "id": "sell4-s3",
+       "type": "short",
+       "q": "A prospect says 'It's too expensive.' Choose a method and write what you would say.",
+       "modelAnswer": "Yes, but: 'Yes, it costs more — but it lasts much longer, so you save money over time.' (Counterbalance or boomerang are also acceptable with a suitable sentence.)",
+       "points": [
+        "Named a correct method",
+        "Sentence matches the method"
+       ]
+      },
+      {
+       "id": "sell4-s4",
+       "type": "short",
+       "q": "Give four buying signals that show a prospect is ready to buy.",
+       "modelAnswer": "Handles the product; has no more questions; asks about price or delivery; reaches for the wallet.",
+       "points": [
+        "Handles product",
+        "No more questions",
+        "Asks price/delivery",
+        "Reaches for wallet"
+       ]
+      },
+      {
+       "id": "sell4-s5",
+       "type": "short",
+       "q": "Mention four sources of finding prospects.",
+       "modelAnswer": "Centre of influence, spotters, observation, advertising, cold canvassing, company records, retailers, trade fairs/exhibitions.",
+       "points": [
+        "Any 4 correct sources"
+       ]
+      },
+      {
+       "id": "sell4-e1",
+       "type": "essay",
+       "q": "Explain the six methods of handling objections with an example for each.",
+       "modelAnswer": "An objection is a sign of interest. 1) Yes, but: agree then answer — 'Yes, it costs more, but it lasts longer.' 2) Counterbalance: offset a valid point with an advantage — 'It's heavier, but it never needs repairs.' 3) Denial: politely correct a wrong idea — 'Actually, delivery is free.' 4) Question: ask back to shrink it — 'What worries you about the size?' 5) Failure to hear: let a minor comment pass and keep to main points. 6) Boomerang: turn the objection into a reason to buy — 'Busy? That's why it saves you time.' Rules: don't argue, rush or over-answer; pause and answer confidently.",
+       "points": [
+        "Yes, but",
+        "Counterbalance",
+        "Denial",
+        "Question",
+        "Failure to hear",
+        "Boomerang",
+        "Examples / rules"
+       ]
+      },
+      {
+       "id": "sell4-e2",
+       "type": "essay",
+       "q": "Explain the closing and follow-up steps of the sales process.",
+       "modelAnswer": "Closing: 1) Spot signals — handles the product, no more questions, asks about price/delivery, reaches for wallet. 2) Trial close — 'Which colour?', 'Cash or card?', 'When should we deliver?' — up to five times. 3) Close — ask for the order directly or use a small incentive, success stories, fear of missing out, or assume the sale. Follow-up: only 10% of dissatisfied customers return; keep in touch, fix complaints fast, keep promises, say thank you (card, note, call). It reduces post-purchase dissonance.",
+       "points": [
+        "Buying signals",
+        "Trial close",
+        "Closing techniques",
+        "10% fact",
+        "Follow-up actions",
+        "Post-purchase dissonance"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sell5",
+     "title": "Chapter 5: Sales Activities",
+     "topics": [
+      "Selling vs non-selling activities",
+      "7 reasons sales activities matter",
+      "Kotler's 6 sales force activities",
+      "Sales-force responsibilities chain",
+      "Order getter vs order taker",
+      "Order processing 5 steps + delivery",
+      "Money collection methods",
+      "Daily sales report",
+      "Support personnel",
+      "Keywords"
+     ],
+     "questions": [
+      {
+       "id": "sell5-m1",
+       "type": "mcq",
+       "q": "Which is a NON-selling activity?",
+       "options": [
+        "Presentation",
+        "Prospecting",
+        "Daily sales reports",
+        "Closing deals"
+       ],
+       "answer": 2,
+       "explain": "Non-selling: reports, collecting payments, market and competitor information."
+      },
+      {
+       "id": "sell5-m2",
+       "type": "mcq",
+       "q": "The six main sales force activities are by:",
+       "options": [
+        "Schiffman",
+        "Jim Rohn",
+        "Kotler",
+        "Rogers"
+       ],
+       "answer": 2,
+       "explain": "Kotler."
+      },
+      {
+       "id": "sell5-m3",
+       "type": "mcq",
+       "q": "When stock is short, the sales force decides who gets what. This is:",
+       "options": [
+        "Communicating",
+        "Allocating",
+        "Servicing",
+        "Prospecting"
+       ],
+       "answer": 1,
+       "explain": "Allocating scarce stock."
+      },
+      {
+       "id": "sell5-m4",
+       "type": "mcq",
+       "q": "A supermarket clerk who writes the order for a customer who already decided is an:",
+       "options": [
+        "Order getter",
+        "Missionary salesperson",
+        "Technical specialist",
+        "Order taker"
+       ],
+       "answer": 3,
+       "explain": "Order taker = clerical."
+      },
+      {
+       "id": "sell5-m5",
+       "type": "mcq",
+       "q": "The first step of order processing is:",
+       "options": [
+        "Picking",
+        "Sorting",
+        "Packaging",
+        "Verification"
+       ],
+       "answer": 3,
+       "explain": "Verification → picking → sorting → packaging → consolidation."
+      },
+      {
+       "id": "sell5-m6",
+       "type": "mcq",
+       "q": "Grouping orders by destination is:",
+       "options": [
+        "Picking",
+        "Sorting",
+        "Consolidation",
+        "Verification"
+       ],
+       "answer": 1,
+       "explain": "Sorting."
+      },
+      {
+       "id": "sell5-m7",
+       "type": "mcq",
+       "q": "Large business payments are usually made by:",
+       "options": [
+        "Cash on delivery",
+        "Coupons",
+        "RTGS or account-payee cheque",
+        "Cash"
+       ],
+       "answer": 2,
+       "explain": "Large sums can't be paid in cash by law."
+      },
+      {
+       "id": "sell5-m8",
+       "type": "mcq",
+       "q": "A medical rep visiting clinics to spread information about new products is a:",
+       "options": [
+        "Missionary salesperson",
+        "Trade salesperson",
+        "Order taker",
+        "Technical specialist"
+       ],
+       "answer": 0,
+       "explain": "Support personnel – missionary."
+      },
+      {
+       "id": "sell5-m9",
+       "type": "mcq",
+       "q": "Which reason for sales activities means 'adapt when markets change'?",
+       "options": [
+        "Market expansion",
+        "Resilience",
+        "Innovation",
+        "Revenue"
+       ],
+       "answer": 1,
+       "explain": "Resilience."
+      },
+      {
+       "id": "sell5-m10",
+       "type": "mcq",
+       "q": "'A potential customer who fits the company's criteria' is a:",
+       "options": [
+        "Client",
+        "Prospect",
+        "Order taker",
+        "Consumer"
+       ],
+       "answer": 1,
+       "explain": "Keyword: prospect."
+      },
+      {
+       "id": "sell5-t1",
+       "type": "tf",
+       "q": "The salesperson is the link between the firm (profit) and the customer (satisfaction).",
+       "answer": true,
+       "explain": "Slide 3."
+      },
+      {
+       "id": "sell5-t2",
+       "type": "tf",
+       "q": "Keeping customers is more expensive than finding new ones.",
+       "answer": false,
+       "explain": "Keeping is cheaper than finding."
+      },
+      {
+       "id": "sell5-t3",
+       "type": "tf",
+       "q": "Order getters are often paid salary plus commission.",
+       "answer": true,
+       "explain": "Creative selling."
+      },
+      {
+       "id": "sell5-t4",
+       "type": "tf",
+       "q": "Support personnel close sales.",
+       "answer": false,
+       "explain": "They help sell but don't close."
+      },
+      {
+       "id": "sell5-t5",
+       "type": "tf",
+       "q": "Technical specialists are trained engineers who help current customers.",
+       "answer": true,
+       "explain": "Support personnel."
+      },
+      {
+       "id": "sell5-t6",
+       "type": "tf",
+       "q": "Packaging protects goods from damage.",
+       "answer": true,
+       "explain": "Order processing step."
+      },
+      {
+       "id": "sell5-t7",
+       "type": "tf",
+       "q": "The daily sales report helps managers spot competitor moves fast.",
+       "answer": true,
+       "explain": "Supervise, plan, react, connect."
+      },
+      {
+       "id": "sell5-t8",
+       "type": "tf",
+       "q": "Customer feedback from sales activities can improve products (innovation).",
+       "answer": true,
+       "explain": "Reasons sales activities matter."
+      },
+      {
+       "id": "sell5-t9",
+       "type": "tf",
+       "q": "An order is complete when the customer inspects the goods and finds the right items with no damage.",
+       "answer": true,
+       "explain": "Order complete."
+      },
+      {
+       "id": "sell5-t10",
+       "type": "tf",
+       "q": "EMI and cash on delivery are payment methods for shop and online buyers.",
+       "answer": true,
+       "explain": "Also cash, cards, online advance payment."
+      },
+      {
+       "id": "sell5-s1",
+       "type": "short",
+       "q": "List Kotler's six main activities of the sales force.",
+       "modelAnswer": "Prospecting, communicating, selling, servicing, information gathering, allocating.",
+       "points": [
+        "Prospecting",
+        "Communicating",
+        "Selling",
+        "Servicing",
+        "Information gathering",
+        "Allocating"
+       ]
+      },
+      {
+       "id": "sell5-s2",
+       "type": "short",
+       "q": "List the five steps of order processing in order.",
+       "modelAnswer": "Verification, picking, sorting, packaging, consolidation.",
+       "points": [
+        "Verification",
+        "Picking",
+        "Sorting",
+        "Packaging",
+        "Consolidation"
+       ]
+      },
+      {
+       "id": "sell5-s3",
+       "type": "short",
+       "q": "Differentiate between an order getter and an order taker.",
+       "modelAnswer": "Order getter: creative selling, finds needs and convinces, wins new customers or bigger orders, often salary + commission. Order taker: customer already decided, writes the order and arranges delivery, clerical skill — e.g. a supermarket clerk.",
+       "points": [
+        "Order getter = creative/persuader",
+        "Wins new customers",
+        "Order taker = customer already decided",
+        "Clerical / example"
+       ]
+      },
+      {
+       "id": "sell5-s4",
+       "type": "short",
+       "q": "Why do managers need a daily sales report?",
+       "modelAnswer": "To supervise (are the right customers visited?), plan (hit sales targets), react (spot competitor moves fast), and connect (link field, customers and office).",
+       "points": [
+        "Supervise",
+        "Plan",
+        "React",
+        "Connect"
+       ]
+      },
+      {
+       "id": "sell5-s5",
+       "type": "short",
+       "q": "Mention two selling and two non-selling activities.",
+       "modelAnswer": "Selling: steps of the sales process, prospecting to closing deals. Non-selling: daily sales reports, collecting payments, market and competitor information.",
+       "points": [
+        "2 selling activities",
+        "2 non-selling activities"
+       ]
+      },
+      {
+       "id": "sell5-e1",
+       "type": "essay",
+       "q": "Explain why sales activities matter for a business.",
+       "modelAnswer": "1) Revenue: turns leads into paying customers. 2) Win and keep customers: keeping is cheaper than finding. 3) Market expansion: reach new markets and buyers. 4) Innovation: customer feedback improves products. 5) Resilience: adapt when markets change. 6) Relationships: long-term loyalty, not one sale. 7) Competitive edge: understand needs better than rivals. Sales keep the business alive.",
+       "points": [
+        "Revenue",
+        "Win & keep customers",
+        "Market expansion",
+        "Innovation",
+        "Resilience",
+        "Relationships",
+        "Competitive edge"
+       ]
+      },
+      {
+       "id": "sell5-e2",
+       "type": "essay",
+       "q": "Explain the sales-force responsibilities from order to report.",
+       "modelAnswer": "1) Order getting: creative selling, finding needs, winning customers. 2) Order taking: recording orders of customers who already decided. 3) Order processing: verification, picking, sorting, packaging, consolidation. 4) Order delivery: customer collects, or courier/logistics/drop-shipper, on time and undamaged; customer inspects. 5) Money collection: cash, cards, EMI, COD, online advance; for businesses cheque, EFT, RTGS; follow up on schedule. 6) Sales reporting: daily sales report to supervise, plan, react and connect. Support personnel (missionary, technical) help throughout but don't close sales.",
+       "points": [
+        "Order getting",
+        "Order taking",
+        "Order processing steps",
+        "Order delivery",
+        "Money collection",
+        "Sales reporting",
+        "Support personnel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adv",
+   "name": "Advertising and Promotion",
+   "examDate": "2026-12-14T08:30:00+04:00",
+   "chapters": [
+    {
+     "id": "adv1",
+     "title": "Chapter 1: Introduction to Advertising",
+     "topics": [
+      "Promotional mix (5 tools)",
+      "Definition of advertising (Houghton Mifflin)",
+      "6 characteristics",
+      "5 objectives with examples",
+      "Role in society",
+      "Active participants (6)",
+      "Target audience (3)",
+      "Mass media (4)",
+      "Benefits to manufacturers, retailers, consumers, salesmen, society",
+      "Advantages & disadvantages",
+      "Red Bull case"
+     ],
+     "questions": [
+      {
+       "id": "adv1-m1",
+       "type": "mcq",
+       "q": "'Buy 1 Get 1 Free' weekend offers in hypermarkets are an example of:",
+       "options": [
+        "Personal selling",
+        "Sales promotion",
+        "Advertising",
+        "Public relations"
+       ],
+       "answer": 1,
+       "explain": "Sales promotion = short-term offers that push a quick sale."
+      },
+      {
+       "id": "adv1-m2",
+       "type": "mcq",
+       "q": "Coca-Cola sponsoring the FIFA World Cup is an example of:",
+       "options": [
+        "Public relations",
+        "Direct marketing",
+        "Personal selling",
+        "Sales promotion"
+       ],
+       "answer": 0,
+       "explain": "PR = building a good name through news and events."
+      },
+      {
+       "id": "adv1-m3",
+       "type": "mcq",
+       "q": "SMS offers from your mobile network are an example of:",
+       "options": [
+        "Advertising",
+        "Direct marketing",
+        "Personal selling",
+        "Public relations"
+       ],
+       "answer": 1,
+       "explain": "Direct marketing = messages sent straight to one customer."
+      },
+      {
+       "id": "adv1-m4",
+       "type": "mcq",
+       "q": "According to the definition, advertising is:",
+       "options": [
+        "Face-to-face selling",
+        "Personal and free",
+        "Only TV commercials",
+        "Non-personal communication, usually paid, through mass media"
+       ],
+       "answer": 3,
+       "explain": "Houghton Mifflin, 1998."
+      },
+      {
+       "id": "adv1-m5",
+       "type": "mcq",
+       "q": "'A billboard can't answer your questions' shows which characteristic?",
+       "options": [
+        "Impersonal",
+        "Has a sponsor",
+        "Targeted",
+        "Paid"
+       ],
+       "answer": 0,
+       "explain": "Impersonal = one-way, through media."
+      },
+      {
+       "id": "adv1-m6",
+       "type": "mcq",
+       "q": "Coca-Cola and Pepsi advertise every year so customers don't switch. This objective is:",
+       "options": [
+        "Help salesmen",
+        "Create demand",
+        "Sustain demand",
+        "Build goodwill"
+       ],
+       "answer": 2,
+       "explain": "Sustain demand."
+      },
+      {
+       "id": "adv1-m7",
+       "type": "mcq",
+       "q": "Nike's 'Just Do It' linking the brand with courage and sport is:",
+       "options": [
+        "Sustain demand",
+        "Create demand",
+        "Build brand image",
+        "Help salesmen"
+       ],
+       "answer": 2,
+       "explain": "Build brand image."
+      },
+      {
+       "id": "adv1-m8",
+       "type": "mcq",
+       "q": "Who plans and creates the ad?",
+       "options": [
+        "Mass media",
+        "Advertiser",
+        "Agency",
+        "Target audience"
+       ],
+       "answer": 2,
+       "explain": "Advertiser pays; agency plans and creates; media carries; audience receives."
+      },
+      {
+       "id": "adv1-m9",
+       "type": "mcq",
+       "q": "'Switch to us and keep your number' ads target:",
+       "options": [
+        "Government",
+        "Competitor's customers",
+        "Non-users",
+        "Current customers"
+       ],
+       "answer": 1,
+       "explain": "Persuade them to switch brands."
+      },
+      {
+       "id": "adv1-m10",
+       "type": "mcq",
+       "q": "Posters, billboards, neon signs and transit ads are which type of media?",
+       "options": [
+        "Electronic",
+        "Direct mail",
+        "Print",
+        "Outdoor"
+       ],
+       "answer": 3,
+       "explain": "Outdoor media."
+      },
+      {
+       "id": "adv1-t1",
+       "type": "tf",
+       "q": "Advertising is the only tool of promotion.",
+       "answer": false,
+       "explain": "It is one of five tools; companies combine all five."
+      },
+      {
+       "id": "adv1-t2",
+       "type": "tf",
+       "q": "Advertising is never free for the sponsor.",
+       "answer": true,
+       "explain": "Characteristic 6: paid."
+      },
+      {
+       "id": "adv1-t3",
+       "type": "tf",
+       "q": "Toy ads appearing during cartoons shows that advertising is targeted.",
+       "answer": true,
+       "explain": "Aimed at existing and potential customers."
+      },
+      {
+       "id": "adv1-t4",
+       "type": "tf",
+       "q": "Apple's '1984' ad introduced the Macintosh — an example of creating demand.",
+       "answer": true,
+       "explain": "Create demand."
+      },
+      {
+       "id": "adv1-t5",
+       "type": "tf",
+       "q": "Advertising lowers selling costs for wholesalers and retailers.",
+       "answer": true,
+       "explain": "Products sell faster because demand already exists."
+      },
+      {
+       "id": "adv1-t6",
+       "type": "tf",
+       "q": "High credibility is a main advantage of advertising.",
+       "answer": false,
+       "explain": "Low credibility is a disadvantage."
+      },
+      {
+       "id": "adv1-t7",
+       "type": "tf",
+       "q": "The effect of advertising on sales is easy to measure.",
+       "answer": false,
+       "explain": "It is hard to measure — a disadvantage."
+      },
+      {
+       "id": "adv1-t8",
+       "type": "tf",
+       "q": "Advertising provides employment for designers, photographers and influencers.",
+       "answer": true,
+       "explain": "Role in society."
+      },
+      {
+       "id": "adv1-t9",
+       "type": "tf",
+       "q": "Red Bull settled a US lawsuit for about $13 million over its 'gives you wings' claim.",
+       "answer": true,
+       "explain": "Shows misleading ads and low credibility."
+      },
+      {
+       "id": "adv1-t10",
+       "type": "tf",
+       "q": "Government authorities are one of the participants that set rules for advertising.",
+       "answer": true,
+       "explain": "Laws on honest ads."
+      },
+      {
+       "id": "adv1-s1",
+       "type": "short",
+       "q": "Define advertising and list its main features.",
+       "modelAnswer": "Advertising is the non-personal communication of marketing information to a target audience, usually paid for by the advertiser and delivered through mass media. Features: impersonal, has a sponsor, targeted, purposeful, uses media, paid.",
+       "points": [
+        "Definition",
+        "Impersonal",
+        "Sponsor",
+        "Targeted",
+        "Purposeful",
+        "Uses media",
+        "Paid"
+       ]
+      },
+      {
+       "id": "adv1-s2",
+       "type": "short",
+       "q": "List the five tools of the promotional mix.",
+       "modelAnswer": "Advertising, sales promotion, public relations, direct marketing, personal selling.",
+       "points": [
+        "Advertising",
+        "Sales promotion",
+        "Public relations",
+        "Direct marketing",
+        "Personal selling"
+       ]
+      },
+      {
+       "id": "adv1-s3",
+       "type": "short",
+       "q": "Mention the active participants in advertising.",
+       "modelAnswer": "Advertiser (pays), agency (plans and creates), production people (copywriters, photographers, designers), mass media (carries the message), target audience (receives it), and government authorities (set rules).",
+       "points": [
+        "Advertiser",
+        "Agency",
+        "Production people",
+        "Mass media",
+        "Target audience",
+        "Government"
+       ]
+      },
+      {
+       "id": "adv1-s4",
+       "type": "short",
+       "q": "List three advantages and three disadvantages of advertising.",
+       "modelAnswer": "Advantages: builds awareness, reaches a wide audience, repetition builds trust, educates, increases sales, high control over the message. Disadvantages: low credibility, can mislead, high cost, effect hard to measure, limited power to persuade, cannot answer all questions.",
+       "points": [
+        "3 advantages",
+        "3 disadvantages"
+       ]
+      },
+      {
+       "id": "adv1-s5",
+       "type": "short",
+       "q": "Give three benefits of advertising to consumers.",
+       "modelAnswer": "Know what exists, where and when; compare products and prices; learn new uses of products; save shopping time.",
+       "points": [
+        "Know what exists",
+        "Compare products & prices",
+        "Learn new uses",
+        "Save time"
+       ]
+      },
+      {
+       "id": "adv1-e1",
+       "type": "essay",
+       "q": "Explain the main objectives of advertising with examples.",
+       "modelAnswer": "The main goal is to sell. 1) Create demand: Apple's '1984' ad introduced the Macintosh. 2) Sustain demand: Coca-Cola and Pepsi advertise every year so customers don't switch. 3) Build goodwill: Coca-Cola's 2015 Ramadan 'Labels off' cans. 4) Build brand image: Nike's 'Just Do It'. 5) Help salesmen: car ads bring buyers to the showroom already interested.",
+       "points": [
+        "Create demand + example",
+        "Sustain demand + example",
+        "Build goodwill + example",
+        "Brand image + example",
+        "Help salesmen + example"
+       ]
+      },
+      {
+       "id": "adv1-e2",
+       "type": "essay",
+       "q": "Explain the benefits of advertising to manufacturers, retailers, consumers, salesmen and society.",
+       "modelAnswer": "Manufacturers: higher sales, easy product launch, reputation and goodwill, smooths seasonal demand, survive competition. Wholesalers/retailers: faster sales, free brand reputation, lower selling costs, product information for staff. Consumers: know what exists, compare products and prices, learn new uses, save time. Salesmen: ad introduces the product first, less effort to convince, customers already trust it. Society: education, more jobs, cheaper newspapers and free apps, reflects the country's way of life.",
+       "points": [
+        "Manufacturers",
+        "Wholesalers & retailers",
+        "Consumers",
+        "Salesmen",
+        "Society"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "adv2",
+     "title": "Chapter 2: Advertising Classifications & Agencies",
+     "topics": [
+      "4 classifications: demand, audience, objective, geography",
+      "Primary vs selective demand",
+      "Consumer, industrial, trade, professional",
+      "Product (informative, persuasive, reminder), institutional, public service, competitive (direct/indirect), advocacy",
+      "National, regional, local",
+      "Agency definition (AAAA)",
+      "6 features of an agency",
+      "4 reasons for using an agency",
+      "9 services",
+      "6 types of agencies",
+      "Full-service departments",
+      "In-house merits & demerits"
+     ],
+     "questions": [
+      {
+       "id": "adv2-m1",
+       "type": "mcq",
+       "q": "'Got Milk?' telling people to drink more milk of any brand is:",
+       "options": [
+        "Institutional",
+        "Primary demand",
+        "Selective demand",
+        "Competitive"
+       ],
+       "answer": 1,
+       "explain": "Primary demand sells the product type, not a brand."
+      },
+      {
+       "id": "adv2-m2",
+       "type": "mcq",
+       "q": "Tide vs Ariel ads saying 'choose MY brand' are:",
+       "options": [
+        "Primary demand",
+        "Advocacy",
+        "Public service",
+        "Selective demand"
+       ],
+       "answer": 3,
+       "explain": "Selective demand = one brand against competitors."
+      },
+      {
+       "id": "adv2-m3",
+       "type": "mcq",
+       "q": "Medicine ads in medical journals aimed at doctors are:",
+       "options": [
+        "Industrial",
+        "Consumer",
+        "Trade",
+        "Professional"
+       ],
+       "answer": 3,
+       "explain": "Professional = doctors, engineers, professors who recommend."
+      },
+      {
+       "id": "adv2-m4",
+       "type": "mcq",
+       "q": "'Distributors wanted' ads are:",
+       "options": [
+        "Consumer advertising",
+        "Industrial advertising",
+        "Professional advertising",
+        "Trade advertising"
+       ],
+       "answer": 3,
+       "explain": "Trade = to wholesalers and dealers."
+      },
+      {
+       "id": "adv2-m5",
+       "type": "mcq",
+       "q": "Coca-Cola's 'Holidays are coming' trucks shown every year are:",
+       "options": [
+        "Reminder",
+        "Advocacy",
+        "Persuasive",
+        "Informative"
+       ],
+       "answer": 0,
+       "explain": "Reminder keeps a well-known brand in mind."
+      },
+      {
+       "id": "adv2-m6",
+       "type": "mcq",
+       "q": "Royal Oman Police road-safety campaigns are:",
+       "options": [
+        "Public service",
+        "Competitive",
+        "Institutional",
+        "Product"
+       ],
+       "answer": 0,
+       "explain": "Public service = change attitudes for community good."
+      },
+      {
+       "id": "adv2-m7",
+       "type": "mcq",
+       "q": "WWF's Earth Hour supporting a cause is:",
+       "options": [
+        "Reminder",
+        "Advocacy",
+        "Selective",
+        "Trade"
+       ],
+       "answer": 1,
+       "explain": "Advocacy supports a cause or idea."
+      },
+      {
+       "id": "adv2-m8",
+       "type": "mcq",
+       "q": "An agency that does creative work only is a:",
+       "options": [
+        "Creative boutique",
+        "In-house agency",
+        "Full-service agency",
+        "Media buying service"
+       ],
+       "answer": 0,
+       "explain": "Creative boutique."
+      },
+      {
+       "id": "adv2-m9",
+       "type": "mcq",
+       "q": "An agency that buys TV, radio and online space in bulk at discounts is:",
+       "options": [
+        "Full service",
+        "Special service group",
+        "Media buying service",
+        "À la carte"
+       ],
+       "answer": 2,
+       "explain": "Media buying service."
+      },
+      {
+       "id": "adv2-m10",
+       "type": "mcq",
+       "q": "Research firms like Nielsen are examples of:",
+       "options": [
+        "Full service",
+        "Creative boutique",
+        "Special service group",
+        "In-house"
+       ],
+       "answer": 2,
+       "explain": "Specialists in one area."
+      },
+      {
+       "id": "adv2-t1",
+       "type": "tf",
+       "q": "Every ad can be classified four ways at once.",
+       "answer": true,
+       "explain": "E.g. Pepsi TV ad in Oman = selective, consumer, competitive, national."
+      },
+      {
+       "id": "adv2-t2",
+       "type": "tf",
+       "q": "Industrial advertising targets manufacturers buying raw materials or machines (B2B).",
+       "answer": true,
+       "explain": "E.g. Caterpillar in trade magazines."
+      },
+      {
+       "id": "adv2-t3",
+       "type": "tf",
+       "q": "Institutional advertising sells a specific product.",
+       "answer": false,
+       "explain": "It sells the company's name and prestige."
+      },
+      {
+       "id": "adv2-t4",
+       "type": "tf",
+       "q": "Direct competitive advertising asks for action now, like 'Offer ends Sunday!'.",
+       "answer": true,
+       "explain": "Indirect shows virtues for later."
+      },
+      {
+       "id": "adv2-t5",
+       "type": "tf",
+       "q": "Local advertising is usually done by retailers.",
+       "answer": true,
+       "explain": "Specific products, prices, location."
+      },
+      {
+       "id": "adv2-t6",
+       "type": "tf",
+       "q": "An in-house agency is owned and run by the advertiser itself.",
+       "answer": true,
+       "explain": "A company's own marketing department."
+      },
+      {
+       "id": "adv2-t7",
+       "type": "tf",
+       "q": "In-house agencies usually attract the best creative talent.",
+       "answer": false,
+       "explain": "Demerit: less top talent — the best prefer big agencies."
+      },
+      {
+       "id": "adv2-t8",
+       "type": "tf",
+       "q": "An à la carte agency lets the client pick only the services it wants.",
+       "answer": true,
+       "explain": "E.g. design from one firm, media from another."
+      },
+      {
+       "id": "adv2-t9",
+       "type": "tf",
+       "q": "Apple's 'Think Different' was made by TBWA\\Chiat\\Day and is institutional advertising.",
+       "answer": true,
+       "explain": "Sold the company's image, not a product."
+      },
+      {
+       "id": "adv2-t10",
+       "type": "tf",
+       "q": "Agencies work for free.",
+       "answer": false,
+       "explain": "They work for a fee."
+      },
+      {
+       "id": "adv2-s1",
+       "type": "short",
+       "q": "Explain the difference between primary and selective demand advertising with an example of each.",
+       "modelAnswer": "Primary demand sells the type of product, not a brand; used when the product is new or the category needs to grow — 'Got Milk?'. Selective demand sells one brand against competitors; used when the market is full of brands — Tide vs Ariel. Test: if the ad still works with a competitor's name, it is primary.",
+       "points": [
+        "Primary definition",
+        "Primary example",
+        "Selective definition",
+        "Selective example"
+       ]
+      },
+      {
+       "id": "adv2-s2",
+       "type": "short",
+       "q": "Name the four types of advertising based on audience.",
+       "modelAnswer": "Consumer, industrial, trade, professional.",
+       "points": [
+        "Consumer",
+        "Industrial",
+        "Trade",
+        "Professional"
+       ]
+      },
+      {
+       "id": "adv2-s3",
+       "type": "short",
+       "q": "What is an advertising agency? Give three reasons for using one.",
+       "modelAnswer": "An independent business organization of creative and business people who develop, prepare and place ads in media for sellers seeking customers (AAAA). Reasons: specialists in one place; outside view (no internal politics); broad experience from many clients; industry insight.",
+       "points": [
+        "Definition",
+        "Specialists",
+        "Outside view",
+        "Broad experience",
+        "Industry insight"
+       ]
+      },
+      {
+       "id": "adv2-s4",
+       "type": "short",
+       "q": "List the six types of advertising agencies.",
+       "modelAnswer": "Full service, in-house, creative boutique, media buying service, à la carte, special service group.",
+       "points": [
+        "Full service",
+        "In-house",
+        "Creative boutique",
+        "Media buying",
+        "À la carte",
+        "Special service group"
+       ]
+      },
+      {
+       "id": "adv2-s5",
+       "type": "short",
+       "q": "Give the merits and demerits of an in-house agency.",
+       "modelAnswer": "Merits: lower cost (keeps the media commission), tighter control over cost and creative work. Demerits: less top talent, less objective (internal politics bias decisions).",
+       "points": [
+        "Lower cost",
+        "Tighter control",
+        "Less top talent",
+        "Less objective"
+       ]
+      },
+      {
+       "id": "adv2-e1",
+       "type": "essay",
+       "q": "Explain the classification of advertising based on objectives with examples.",
+       "modelAnswer": "Product advertising promotes one product: informative (new phone features), persuasive (Pepsi Challenge), reminder (Coca-Cola holiday trucks). Institutional: builds the company's image — GE 'Imagination at work'. Public service: changes attitudes for the community — Royal Oman Police road safety. Competitive: sells a brand against rivals in growth/maturity; direct ('Offer ends Sunday') or indirect (car safety ad) — Burger King vs McDonald's. Advocacy: supports a cause — WWF Earth Hour.",
+       "points": [
+        "Product: informative, persuasive, reminder",
+        "Institutional",
+        "Public service",
+        "Competitive direct/indirect",
+        "Advocacy",
+        "Examples"
+       ]
+      },
+      {
+       "id": "adv2-e2",
+       "type": "essay",
+       "q": "Explain the services rendered by a full-service advertising agency.",
+       "modelAnswer": "1) Selection of clients: sound, well-managed clients. 2) Media selection: cost, audience, product, client needs. 3) Advertising planning: know product, market, competitors. 4) Creative function: copy, layout, photos, message. 5) Research: facts on market and buyers' habits. 6) Client approval: show the ad, make changes, get OK. 7) Marketing function: advise on target, price, distribution. 8) Evaluation: measure effect, suggest fixes. 9) Coordination: work with the client's sales team. Main goal: greater profit for the client in the long run.",
+       "points": [
+        "At least 6 of the 9 services",
+        "Brief explanation of each",
+        "Main goal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "adv3",
+     "title": "Chapter 3: Advertising Media",
+     "topics": [
+      "Right media, place, time, people",
+      "Meaning of advertising media",
+      "Reach, attention, economy",
+      "11 determinants of media choice",
+      "Circulation",
+      "Radio + adv/disadv",
+      "Internet: 4 forms, 8 advantages, 5 disadvantages",
+      "TV + adv/disadv",
+      "Press: newspapers & magazines + adv/disadv",
+      "Outdoor: characteristics, 8 forms, adv/disadv",
+      "Display/indoor: 6 forms",
+      "Comparison table"
+     ],
+     "questions": [
+      {
+       "id": "adv3-m1",
+       "type": "mcq",
+       "q": "An advertising medium is:",
+       "options": [
+        "The target audience",
+        "The advertiser who pays",
+        "The ad agency",
+        "The vehicle that carries the advertising message"
+       ],
+       "answer": 3,
+       "explain": "A means or vehicle through which the message is passed on."
+      },
+      {
+       "id": "adv3-m2",
+       "type": "mcq",
+       "q": "Every medium must try to achieve reach, attention and:",
+       "options": [
+        "Economy",
+        "Education",
+        "Entertainment",
+        "Emotion"
+       ],
+       "answer": 0,
+       "explain": "Reach, attention, economy."
+      },
+      {
+       "id": "adv3-m3",
+       "type": "mcq",
+       "q": "'Sale ends today!' needs fast media like radio and daily newspaper. Which determinant?",
+       "options": [
+        "Message and appeal",
+        "Budget",
+        "Size of business",
+        "Penetration"
+       ],
+       "answer": 0,
+       "explain": "Urgent message needs fast media."
+      },
+      {
+       "id": "adv3-m4",
+       "type": "mcq",
+       "q": "Circulation means:",
+       "options": [
+        "Copies sold at full price after free copies and returns are removed",
+        "Number of ads",
+        "Number of readers",
+        "Number of pages"
+       ],
+       "answer": 0,
+       "explain": "Circulation ≠ readership."
+      },
+      {
+       "id": "adv3-m5",
+       "type": "mcq",
+       "q": "Which medium is called 'word-of-mouth advertising on a wide scale'?",
+       "options": [
+        "Outdoor",
+        "Radio",
+        "TV",
+        "Internet"
+       ],
+       "answer": 1,
+       "explain": "Radio speaks to the ear, reaching even people who cannot read."
+      },
+      {
+       "id": "adv3-m6",
+       "type": "mcq",
+       "q": "A small billboard across the top or bottom of a web page is a:",
+       "options": [
+        "Spam",
+        "Pop-up",
+        "Banner",
+        "Sponsorship"
+       ],
+       "answer": 2,
+       "explain": "Banners."
+      },
+      {
+       "id": "adv3-m7",
+       "type": "mcq",
+       "q": "Which medium is best for products that need a demonstration?",
+       "options": [
+        "Outdoor",
+        "Radio",
+        "Newspaper",
+        "Television"
+       ],
+       "answer": 3,
+       "explain": "TV combines sound and pictures."
+      },
+      {
+       "id": "adv3-m8",
+       "type": "mcq",
+       "q": "Newspapers charge advertisers by:",
+       "options": [
+        "Minutes",
+        "Number of readers",
+        "Number of words",
+        "Column centimetre"
+       ],
+       "answer": 3,
+       "explain": "The space the ad takes, plus extra for special positions."
+      },
+      {
+       "id": "adv3-m9",
+       "type": "mcq",
+       "q": "Which is the oldest advertising medium?",
+       "options": [
+        "Radio",
+        "Outdoor",
+        "Press",
+        "Television"
+       ],
+       "answer": 1,
+       "explain": "Outdoor (mural) – the oldest and still most common."
+      },
+      {
+       "id": "adv3-m10",
+       "type": "mcq",
+       "q": "Glass cabinets grouping jewellery and watches are:",
+       "options": [
+        "Showrooms",
+        "Counter display",
+        "Showcases",
+        "Window display"
+       ],
+       "answer": 2,
+       "explain": "Display/indoor publicity – showcases."
+      },
+      {
+       "id": "adv3-t1",
+       "type": "tf",
+       "q": "A great ad in the wrong media is wasted.",
+       "answer": true,
+       "explain": "Right media, place, time, people."
+      },
+      {
+       "id": "adv3-t2",
+       "type": "tf",
+       "q": "One single medium usually achieves reach, attention and economy perfectly.",
+       "answer": false,
+       "explain": "No single medium does all three; companies combine media."
+      },
+      {
+       "id": "adv3-t3",
+       "type": "tf",
+       "q": "Radio Sultanate of Oman and Radio Salalah were founded in 1970.",
+       "answer": true,
+       "explain": "From the radio slide."
+      },
+      {
+       "id": "adv3-t4",
+       "type": "tf",
+       "q": "Radio can show the product and its package.",
+       "answer": false,
+       "explain": "Sound only — no demonstration."
+      },
+      {
+       "id": "adv3-t5",
+       "type": "tf",
+       "q": "The internet is described as the only truly global medium.",
+       "answer": true,
+       "explain": "Enormous audience advantage."
+      },
+      {
+       "id": "adv3-t6",
+       "type": "tf",
+       "q": "Unwanted mass e-mail advertising is called spam.",
+       "answer": true,
+       "explain": "E-mail ads should go to customers who asked."
+      },
+      {
+       "id": "adv3-t7",
+       "type": "tf",
+       "q": "TV advertising is cheap and suitable for small advertisers.",
+       "answer": false,
+       "explain": "Very expensive; excludes small advertisers."
+      },
+      {
+       "id": "adv3-t8",
+       "type": "tf",
+       "q": "Newspapers have the cheapest cost per reader but a very short life.",
+       "answer": true,
+       "explain": "Only one day."
+      },
+      {
+       "id": "adv3-t9",
+       "type": "tf",
+       "q": "Outdoor advertising has a longer life and is economical.",
+       "answer": true,
+       "explain": "Outdoor advantages."
+      },
+      {
+       "id": "adv3-t10",
+       "type": "tf",
+       "q": "Exhibitions introduce new products and are mainly for selling on the spot.",
+       "answer": false,
+       "explain": "Trade fairs introduce new products — no selling."
+      },
+      {
+       "id": "adv3-s1",
+       "type": "short",
+       "q": "What is meant by advertising media? Give four examples.",
+       "modelAnswer": "A means or vehicle through which the advertising message is passed on to customers, readers, viewers, listeners or passers-by. Examples: newspapers and magazines, radio and TV, the internet, posters and billboards, direct mail and catalogues.",
+       "points": [
+        "Definition",
+        "4 examples"
+       ]
+      },
+      {
+       "id": "adv3-s2",
+       "type": "short",
+       "q": "Mention any six determinants of advertising media choice.",
+       "modelAnswer": "Nature of product, market requirements, advertising objectives, distribution strategy, message and appeal, budget, competitors' choices, media circulation, media availability, penetration, size of business.",
+       "points": [
+        "Any 6 correct determinants"
+       ]
+      },
+      {
+       "id": "adv3-s3",
+       "type": "short",
+       "q": "State three advantages and three disadvantages of television advertising.",
+       "modelAnswer": "Advantages: combines sound and pictures (most powerful), attractive and impressive, best for demonstration, geographical selectivity, wide coverage. Disadvantages: very expensive, short-lived message, very brief ads, needs long-term planning and approval, lacks flexibility.",
+       "points": [
+        "3 advantages",
+        "3 disadvantages"
+       ]
+      },
+      {
+       "id": "adv3-s4",
+       "type": "short",
+       "q": "List five forms of outdoor advertising.",
+       "modelAnswer": "Posters, advertising boards, vehicle ads, electric displays, neon signs, sky advertising, sandwichmen, stickers.",
+       "points": [
+        "Any 5 correct forms"
+       ]
+      },
+      {
+       "id": "adv3-s5",
+       "type": "short",
+       "q": "List the forms of display (indoor) publicity.",
+       "modelAnswer": "Window display, interior decoration, counter display, showcases, showrooms, exhibitions.",
+       "points": [
+        "Window display",
+        "Interior decoration",
+        "Counter display",
+        "Showcases",
+        "Showrooms",
+        "Exhibitions"
+       ]
+      },
+      {
+       "id": "adv3-e1",
+       "type": "essay",
+       "q": "Explain any five factors (determinants) that decide the choice of advertising media, with examples.",
+       "modelAnswer": "a) Nature of product: products that must be seen need visual media — clothes and cars on TV/Instagram. b) Market requirements: luxury fashion in high-end magazines. c) Advertising objectives: corporate image in press, product on radio/TV. d) Distribution strategy: shop products use outdoor + TV to pull buyers. e) Message and appeal: 'Sale ends today' on radio/daily paper. f) Budget: big budget TV, small shop local paper. g) Competitors' choices. h) Circulation. i) Availability: prime TV slots sell out. j) Penetration: national radio reaches villages. k) Size of business: bank on national TV, bakery on local Instagram.",
+       "points": [
+        "5 determinants named",
+        "Each explained",
+        "Examples given"
+       ]
+      },
+      {
+       "id": "adv3-e2",
+       "type": "essay",
+       "q": "Discuss the advantages and disadvantages of outdoor advertising and describe its forms.",
+       "modelAnswer": "Outdoor (mural/wall) advertising is the oldest medium: posters, walls, neon signs, billboards, vehicle ads, sky-writing. Characteristics: mass appeal, long life, high coverage, big and eye-catching, flexible sites. Forms: posters, advertising boards, vehicle ads, electric displays, neon signs, sky advertising, sandwichmen, stickers. Advantages: wide coverage and attention, useful for local dealers, best in cities and busy roads, flexible local/regional/national, easy to remember, economical with long life, good for brand names and packages. Disadvantages: public dislike of walls used without permission, message must be brief, effect hard to measure, wall writing can be defective or offensive.",
+       "points": [
+        "Definition / oldest medium",
+        "Forms",
+        "Advantages (4+)",
+        "Disadvantages (3+)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "adv4",
+     "title": "Chapter 4: Advertising Planning & Campaign",
+     "topics": [
+      "Media planning definition",
+      "6 steps in media planning",
+      "Media type vs media vehicle",
+      "Reach, frequency, GRP, continuity",
+      "GRP calculation",
+      "Media mix and media buying",
+      "5 criteria for media vehicle; readership",
+      "Five Ms",
+      "Mission: inform, persuade, remind",
+      "Money: % of sales, competitive parity",
+      "Message: USP",
+      "Campaign definition + who plans",
+      "6 steps of campaign",
+      "Push vs pull"
+     ],
+     "questions": [
+      {
+       "id": "adv4-m1",
+       "type": "mcq",
+       "q": "GRP equals:",
+       "options": [
+        "Reach + frequency",
+        "Reach × frequency",
+        "Reach ÷ frequency",
+        "Circulation × readers"
+       ],
+       "answer": 1,
+       "explain": "80 × 2.5 = 200 GRP."
+      },
+      {
+       "id": "adv4-m2",
+       "type": "mcq",
+       "q": "Reach is 60% and frequency is 3. GRP = ?",
+       "options": [
+        "20",
+        "180",
+        "120",
+        "63"
+       ],
+       "answer": 1,
+       "explain": "60 × 3 = 180."
+      },
+      {
+       "id": "adv4-m3",
+       "type": "mcq",
+       "q": "GRP is 300 and reach is 75%. Frequency = ?",
+       "options": [
+        "4",
+        "375",
+        "3",
+        "225"
+       ],
+       "answer": 0,
+       "explain": "300 ÷ 75 = 4."
+      },
+      {
+       "id": "adv4-m4",
+       "type": "mcq",
+       "q": "'How many times the average person sees the ad in a period' is:",
+       "options": [
+        "Continuity",
+        "Frequency",
+        "Coverage",
+        "Reach"
+       ],
+       "answer": 1,
+       "explain": "Frequency."
+      },
+      {
+       "id": "adv4-m5",
+       "type": "mcq",
+       "q": "Times of Oman, chosen as the exact paper, is a:",
+       "options": [
+        "Media type",
+        "Media vehicle",
+        "Media objective",
+        "Media mix"
+       ],
+       "answer": 1,
+       "explain": "Media type = newspaper; vehicle = Times of Oman."
+      },
+      {
+       "id": "adv4-m6",
+       "type": "mcq",
+       "q": "The most important criterion for choosing a media vehicle is:",
+       "options": [
+        "Timing",
+        "Cost",
+        "Coverage",
+        "Consumer confidence"
+       ],
+       "answer": 2,
+       "explain": "Coverage."
+      },
+      {
+       "id": "adv4-m7",
+       "type": "mcq",
+       "q": "A paper sells 20,000 copies, each read by 3 people. Readership = ?",
+       "options": [
+        "60,000",
+        "23,000",
+        "6,667",
+        "20,003"
+       ],
+       "answer": 0,
+       "explain": "Readership = circulation × readers per copy."
+      },
+      {
+       "id": "adv4-m8",
+       "type": "mcq",
+       "q": "Which is NOT one of the five Ms?",
+       "options": [
+        "Measurement",
+        "Money",
+        "Mission",
+        "Market"
+       ],
+       "answer": 3,
+       "explain": "Mission, Money, Message, Media, Measurement."
+      },
+      {
+       "id": "adv4-m9",
+       "type": "mcq",
+       "q": "Spending as much as competitors spend is the:",
+       "options": [
+        "Competitive parity method",
+        "Media buying",
+        "Objective method",
+        "Percentage of sales method"
+       ],
+       "answer": 0,
+       "explain": "Claims to prevent advertising wars."
+      },
+      {
+       "id": "adv4-m10",
+       "type": "mcq",
+       "q": "Trade promotion like allowances, free goods and push money is used in:",
+       "options": [
+        "Institutional advertising",
+        "Pull strategy",
+        "Push strategy",
+        "Reminder advertising"
+       ],
+       "answer": 2,
+       "explain": "Push = through the sellers."
+      },
+      {
+       "id": "adv4-t1",
+       "type": "tf",
+       "q": "Media planning aims to get the most from the budget and avoid duplicate audiences.",
+       "answer": true,
+       "explain": "Definition of media planning."
+      },
+      {
+       "id": "adv4-t2",
+       "type": "tf",
+       "q": "There is one single best media plan for all products.",
+       "answer": false,
+       "explain": "It depends — e.g. luxury cars in a depression."
+      },
+      {
+       "id": "adv4-t3",
+       "type": "tf",
+       "q": "Continuity means how long the ad runs or whether it runs in bursts.",
+       "answer": true,
+       "explain": "E.g. every week all year, or only in Ramadan."
+      },
+      {
+       "id": "adv4-t4",
+       "type": "tf",
+       "q": "'Increase sales' is a clear enough advertising objective.",
+       "answer": false,
+       "explain": "Too vague; must choose inform, persuade or remind."
+      },
+      {
+       "id": "adv4-t5",
+       "type": "tf",
+       "q": "The percentage of sales method treats sales as the cause of advertising, which is circular reasoning.",
+       "answer": true,
+       "explain": "Sales are the result of advertising."
+      },
+      {
+       "id": "adv4-t6",
+       "type": "tf",
+       "q": "M&M's 'Melts in your mouth, not in your hand' is an example of a USP.",
+       "answer": true,
+       "explain": "A clear, unique benefit."
+      },
+      {
+       "id": "adv4-t7",
+       "type": "tf",
+       "q": "It is easy to separate the effect of advertising from other factors on sales.",
+       "answer": false,
+       "explain": "Price, weather, competitors and economy also affect sales."
+      },
+      {
+       "id": "adv4-t8",
+       "type": "tf",
+       "q": "An advertising campaign is a series of ads with the same or similar message, in one or more media, over a period of time.",
+       "answer": true,
+       "explain": "Definition."
+      },
+      {
+       "id": "adv4-t9",
+       "type": "tf",
+       "q": "Pull strategy is aimed at final consumers using mass advertising.",
+       "answer": true,
+       "explain": "Consumer promotion: samples, refunds, price-offs, premiums."
+      },
+      {
+       "id": "adv4-t10",
+       "type": "tf",
+       "q": "In campaign planning, the cheapest option is always the best.",
+       "answer": false,
+       "explain": "Evaluate options: cheapest is not always best."
+      },
+      {
+       "id": "adv4-s1",
+       "type": "short",
+       "q": "What is media planning? List its six steps.",
+       "modelAnswer": "Finding the best medium or combination of media for the best overall effect for the brand, getting the most from the budget and avoiding duplicate audiences. Steps: target market, media objectives, media types, media vehicles, allocate funds, schedule.",
+       "points": [
+        "Definition",
+        "Target market",
+        "Media objectives",
+        "Media types",
+        "Media vehicles",
+        "Allocate funds",
+        "Schedule"
+       ]
+      },
+      {
+       "id": "adv4-s2",
+       "type": "short",
+       "q": "Define reach, frequency and GRP. If reach is 70% and frequency is 3, what is the GRP?",
+       "modelAnswer": "Reach: number of different people who see the ad at least once in a period. Frequency: average number of times a person sees it. GRP: total weight = reach × frequency. 70 × 3 = 210 GRP.",
+       "points": [
+        "Reach",
+        "Frequency",
+        "GRP formula",
+        "210"
+       ]
+      },
+      {
+       "id": "adv4-s3",
+       "type": "short",
+       "q": "List the five Ms of advertising.",
+       "modelAnswer": "Mission (objectives), Money (budget), Message (what to say), Media (which media), Measurement (judging results).",
+       "points": [
+        "Mission",
+        "Money",
+        "Message",
+        "Media",
+        "Measurement"
+       ]
+      },
+      {
+       "id": "adv4-s4",
+       "type": "short",
+       "q": "Mention the six steps of planning an advertising campaign.",
+       "modelAnswer": "Define the budget, know the audience, evaluate options, stay consistent, set frequency, make it catchy.",
+       "points": [
+        "Budget",
+        "Audience",
+        "Evaluate options",
+        "Consistent",
+        "Frequency",
+        "Catchy"
+       ]
+      },
+      {
+       "id": "adv4-s5",
+       "type": "short",
+       "q": "Explain the two methods of setting the advertising budget.",
+       "modelAnswer": "Percentage of sales: a fixed % of sales (200,000 × 5% = 10,000 OMR); problem: circular — sales are the result, and when sales fall you spend less when you need more. Competitive parity: spend as much as competitors; claims to prevent ad wars; problem: every company is different.",
+       "points": [
+        "% of sales + example",
+        "Problem of % of sales",
+        "Competitive parity",
+        "Problem of parity"
+       ]
+      },
+      {
+       "id": "adv4-e1",
+       "type": "essay",
+       "q": "Explain the five Ms of advertising.",
+       "modelAnswer": "Mission: objectives (Kotler) — inform (new product, phone launch), persuade (Pepsi Challenge), remind (Coca-Cola trucks); 'increase sales' is too vague. Money: budget — % of sales or competitive parity, each with problems. Message: what and how to say it; USP, appealing tone, catchy words — Nike 'Just Do It', M&M's. Media: a media mix and right timing for seasons (Ramadan & Eid, back to school, summer). Measurement: decide to continue or stop; hard because many factors affect sales; surveys, promo codes, clicks.",
+       "points": [
+        "Mission + 3 objectives",
+        "Money + methods",
+        "Message + USP",
+        "Media + timing",
+        "Measurement + why hard"
+       ]
+      },
+      {
+       "id": "adv4-e2",
+       "type": "essay",
+       "q": "Compare push and pull promotional strategies.",
+       "modelAnswer": "Push: moves the product through sellers (manufacturer → wholesaler → retailer → consumer); aimed at middlemen; main tool personal selling; trade promotion (allowances, free goods, sales contests, push money); best for industrial goods, medicines, life insurance, high-priced products — medicine reps visit doctors. Pull: demand from buyers pulls the product; aimed at final consumers; main tool mass advertising; consumer promotion (samples, refunds, price-offs, premiums); best for well-known consumer brands — a smartphone ad makes people ask shops for it. Most consumer-goods firms use a push–pull combination.",
+       "points": [
+        "Push direction & target",
+        "Push tools & best for",
+        "Pull direction & target",
+        "Pull tools & best for",
+        "Examples",
+        "Combination"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "adv5",
+     "title": "Chapter 5: Advertising Ethics & Society",
+     "topics": [
+      "Definition of ethics + 4 values",
+      "O'Guinn's 4 rules of ethical advertising",
+      "Kintner's 8 social responsibilities",
+      "10 ethical issues with real cases: puffery (Red Bull), misleading (VW), subliminal (Vicary), children (cereals), stereotypes (Dove), privacy (Facebook), health (Kellogg's), emotions (false urgency), tobacco (Joe Camel), alcohol"
+     ],
+     "questions": [
+      {
+       "id": "adv5-m1",
+       "type": "mcq",
+       "q": "Which is NOT one of the four values of ethics?",
+       "options": [
+        "Honesty",
+        "Integrity",
+        "Sensitivity",
+        "Profit"
+       ],
+       "answer": 3,
+       "explain": "Honesty, integrity, fairness, sensitivity."
+      },
+      {
+       "id": "adv5-m2",
+       "type": "mcq",
+       "q": "'Keep your promises' describes:",
+       "options": [
+        "Sensitivity",
+        "Integrity",
+        "Fairness",
+        "Honesty"
+       ],
+       "answer": 1,
+       "explain": "Integrity."
+      },
+      {
+       "id": "adv5-m3",
+       "type": "mcq",
+       "q": "The four rules of ethical advertising are by:",
+       "options": [
+        "Earl W. Kintner",
+        "Thomas C. O'Guinn",
+        "James Vicary",
+        "Philip Kotler"
+       ],
+       "answer": 1,
+       "explain": "O'Guinn (1997). Kintner = social responsibilities."
+      },
+      {
+       "id": "adv5-m4",
+       "type": "mcq",
+       "q": "'The best coffee in Oman!' is an example of:",
+       "options": [
+        "Puffery",
+        "Stereotyping",
+        "Subliminal advertising",
+        "Privacy issue"
+       ],
+       "answer": 0,
+       "explain": "Exaggerated claim that cannot be proved."
+      },
+      {
+       "id": "adv5-m5",
+       "type": "mcq",
+       "q": "Volkswagen's 'Clean diesel' case is an example of:",
+       "options": [
+        "Children exploitation",
+        "Tobacco",
+        "Puffery",
+        "Misleading claims"
+       ],
+       "answer": 3,
+       "explain": "Cars cheated on emission tests; FTC sued in 2016."
+      },
+      {
+       "id": "adv5-m6",
+       "type": "mcq",
+       "q": "'Eat popcorn · Drink Coca-Cola' flashed for a split second is:",
+       "options": [
+        "Subliminal advertising",
+        "Emotional manipulation",
+        "Puffery",
+        "Privacy"
+       ],
+       "answer": 0,
+       "explain": "James Vicary, 1957; admitted it was made up in 1962."
+      },
+      {
+       "id": "adv5-m7",
+       "type": "mcq",
+       "q": "The FTC fined Facebook $5 billion in 2019 for:",
+       "options": [
+        "Stereotyping",
+        "Puffery",
+        "Failing to protect users' data (privacy)",
+        "Tobacco ads"
+       ],
+       "answer": 2,
+       "explain": "After Cambridge Analytica."
+      },
+      {
+       "id": "adv5-m8",
+       "type": "mcq",
+       "q": "'Only 1 left!' shown on every product every day is:",
+       "options": [
+        "Puffery",
+        "False urgency – emotional manipulation",
+        "Subliminal",
+        "Health risk"
+       ],
+       "answer": 1,
+       "explain": "Makes you panic and buy now."
+      },
+      {
+       "id": "adv5-m9",
+       "type": "mcq",
+       "q": "Kellogg's claim that its cereal 'improves attentiveness by nearly 20%' is an issue of:",
+       "options": [
+        "Health and safety",
+        "Privacy",
+        "Stereotypes",
+        "Alcohol"
+       ],
+       "answer": 0,
+       "explain": "FTC found it unsupported (2009)."
+      },
+      {
+       "id": "adv5-m10",
+       "type": "mcq",
+       "q": "A cleaning ad where only women clean and men watch TV is:",
+       "options": [
+        "Stereotyping",
+        "Subliminal",
+        "Puffery",
+        "Tobacco"
+       ],
+       "answer": 0,
+       "explain": "Unfair gender stereotype."
+      },
+      {
+       "id": "adv5-t1",
+       "type": "tf",
+       "q": "Ethics are moral standards against which behaviour is judged.",
+       "answer": true,
+       "explain": "Definition."
+      },
+      {
+       "id": "adv5-t2",
+       "type": "tf",
+       "q": "Hiding a casino ad inside a children's show is acceptable if it is short.",
+       "answer": false,
+       "explain": "Rule 3: always show the sponsor."
+      },
+      {
+       "id": "adv5-t3",
+       "type": "tf",
+       "q": "Gambling and betting ads in the media must be controlled.",
+       "answer": true,
+       "explain": "Rule 4: check controversial products."
+      },
+      {
+       "id": "adv5-t4",
+       "type": "tf",
+       "q": "Being accountable to the public is one of Kintner's social responsibilities.",
+       "answer": true,
+       "explain": "Responsibility 5."
+      },
+      {
+       "id": "adv5-t5",
+       "type": "tf",
+       "q": "Red Bull admitted wrongdoing in its 2014 settlement.",
+       "answer": false,
+       "explain": "It settled for about $13 million without admitting wrongdoing."
+      },
+      {
+       "id": "adv5-t6",
+       "type": "tf",
+       "q": "Children can critically judge marketing messages like adults.",
+       "answer": false,
+       "explain": "They are easy to influence."
+      },
+      {
+       "id": "adv5-t7",
+       "type": "tf",
+       "q": "Dove removed a 2017 Facebook body-wash ad seen as racist and apologised.",
+       "answer": true,
+       "explain": "Stereotyping case."
+      },
+      {
+       "id": "adv5-t8",
+       "type": "tf",
+       "q": "Camel retired Joe Camel in 1997 under public and government pressure.",
+       "answer": true,
+       "explain": "Critics said it attracted children."
+      },
+      {
+       "id": "adv5-t9",
+       "type": "tf",
+       "q": "In the USA, TV ads for strong alcohol are banned by law.",
+       "answer": false,
+       "explain": "Not banned by law; companies limit them voluntarily."
+      },
+      {
+       "id": "adv5-t10",
+       "type": "tf",
+       "q": "A warm family ad that makes you smile is unethical emotional manipulation.",
+       "answer": false,
+       "explain": "Emotion is unethical only when it uses fears and insecurities."
+      },
+      {
+       "id": "adv5-s1",
+       "type": "short",
+       "q": "What are ethics? Name the four values they include.",
+       "modelAnswer": "Moral standards or principles against which a person's or company's behaviour is judged. Values: honesty (tell the truth), integrity (keep promises), fairness (treat everyone equally), sensitivity (respect feelings).",
+       "points": [
+        "Definition",
+        "Honesty",
+        "Integrity",
+        "Fairness",
+        "Sensitivity"
+       ]
+      },
+      {
+       "id": "adv5-s2",
+       "type": "short",
+       "q": "List the four rules of ethical advertising (Thomas O'Guinn).",
+       "modelAnswer": "No deception or puffery; control ads for children; always show the sponsor; check controversial products (gambling, betting).",
+       "points": [
+        "No deception/puffery",
+        "Control children's ads",
+        "Show the sponsor",
+        "Check controversial products"
+       ]
+      },
+      {
+       "id": "adv5-s3",
+       "type": "short",
+       "q": "Mention any four social responsibilities of advertising (Earl Kintner).",
+       "modelAnswer": "Avoid unhealthy competition; avoid sales through deception; don't use market power to stop innovation; don't flood consumers with false statements; be accountable to the public; care for the company family; follow ethical considerations; respect government agencies' interests.",
+       "points": [
+        "Any 4 correct responsibilities"
+       ]
+      },
+      {
+       "id": "adv5-s4",
+       "type": "short",
+       "q": "What is the difference between puffery and a misleading claim? Give an example of each.",
+       "modelAnswer": "Puffery: exaggerated claims that cannot be proved — 'Red Bull gives you wings' / 'best coffee in Oman'. Misleading claim: stretching the truth or hiding important facts — Volkswagen 'clean diesel' cheated emission tests.",
+       "points": [
+        "Puffery definition",
+        "Puffery example",
+        "Misleading definition",
+        "Misleading example"
+       ]
+      },
+      {
+       "id": "adv5-s5",
+       "type": "short",
+       "q": "List the ten ethical issues in advertising.",
+       "modelAnswer": "Puffery, misleading claims, subliminal ads, exploitation of children, stereotypes, privacy, health and safety, emotional manipulation, tobacco, alcohol.",
+       "points": [
+        "At least 8 of 10 issues"
+       ]
+      },
+      {
+       "id": "adv5-e1",
+       "type": "essay",
+       "q": "Explain any five ethical issues in advertising with a real example of each.",
+       "modelAnswer": "Puffery: unprovable exaggeration — Red Bull 'gives you wings', $13m settlement (2014). Misleading claims: stretching truth/hiding facts — VW 'clean diesel', FTC court 2016. Subliminal: hidden messages — Vicary 1957 'Eat popcorn, drink Coca-Cola'. Children: using their weakness — cartoon cereals with free toys. Stereotypes: Dove 2017 ad. Privacy: Facebook $5bn fine 2019. Health: Kellogg's attentiveness claim 2009. Emotions: false urgency 'Only 2 left'. Tobacco: Joe Camel retired 1997. Alcohol: ads reaching under-age drinkers; voluntary limits in the USA.",
+       "points": [
+        "5 issues named",
+        "Each defined",
+        "Real example for each"
+       ]
+      },
+      {
+       "id": "adv5-e2",
+       "type": "essay",
+       "q": "Describe ethical advertising: the four values, O'Guinn's rules and Kintner's social responsibilities.",
+       "modelAnswer": "Ethics: moral standards judging behaviour; values: honesty, integrity, fairness, sensitivity. O'Guinn's 4 rules: no deception or puffery; control ads for children; always show the sponsor; check controversial products like gambling. Kintner's responsibilities: avoid unhealthy competition, no sales through deception, don't block innovation, no false statements, accountable to the public, care for employees/managers/shareholders, follow ethics, respect government agencies. Test: would the advertiser be happy if everyone knew how the ad was made and who paid?",
+       "points": [
+        "Definition + 4 values",
+        "O'Guinn's 4 rules",
+        "Kintner's responsibilities (4+)",
+        "Conclusion/test"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "presentation": {
+  "title": "Think Before You Buy",
+  "examDate": "2026-12-09T08:30:00+04:00",
+  "targetMinutes": 15,
+  "slides": [
+   {
+    "n": 1,
+    "title": "Title",
+    "keyLines": [
+     "Good morning, everyone. My name is Azan.",
+     "My topic is Think Before You Buy."
+    ],
+    "cues": "Introduce the habit we all share: buying things without thinking.",
+    "targetSeconds": 30
+   },
+   {
+    "n": 2,
+    "title": "Did you plan all of this? (receipt)",
+    "keyLines": [
+     "So today, I have one goal: I want to convince you to think before you buy."
+    ],
+    "cues": "[Pull out the receipt slowly, pause 2 sec] Long receipt: chips, phone case, unknown drink, desk toy, a 3rd charger. Came for one thing. Nobody forced them, nobody planned it. Could be any of us — shopping bag or online cart.",
+    "targetSeconds": 90
+   },
+   {
+    "n": 3,
+    "title": "It is not a small problem",
+    "keyLines": [
+     "81% made an impulse purchase this year.",
+     "62% regretted it. 34% said it caused financial stress.",
+     "The problem is that we buy without a process."
+    ],
+    "cues": "Say it's a 2026 US survey. 81% = almost everyone. More than half regretted, one in three stressed. A phone, a notification, a discount — a decision in seconds. Buying is normal.",
+    "targetSeconds": 60
+   },
+   {
+    "n": 4,
+    "title": "Every purchase deserves a process",
+    "keyLines": [
+     "My claim is simple: every purchase deserves this process."
+    ],
+    "cues": "From our consumer behaviour course: 5 steps — need recognition, information search, evaluation of alternatives, purchase decision, post-purchase evaluation.",
+    "targetSeconds": 45
+   },
+   {
+    "n": 5,
+    "title": "Preview: three parts",
+    "keyLines": [
+     "I will divide my presentation into three parts.",
+     "Need. Compare. Learn."
+    ],
+    "cues": "First, know your real need. Second, compare before you choose. Third, learn after you buy. Remember these three words.",
+    "targetSeconds": 30
+   },
+   {
+    "n": 6,
+    "title": "1. Know your real need",
+    "keyLines": [
+     "Reason one: know your real need.",
+     "That was not a need. That was an urge.",
+     "Need or urge?"
+    ],
+    "cues": "Step one = need recognition: a problem the buyer wants to solve. 'Imagine' Ahmed and Salem — AC stops in summer. Salem: 'I will decide this week.' Ahmed sees flash sale 70% off headphones, buys in one minute — solves a problem he never had.",
+    "targetSeconds": 90
+   },
+   {
+    "n": 7,
+    "title": "Deals and rewards push us",
+    "keyLines": [
+     "Deal 65%, reward 64%.",
+     "A discount is a push, not a need.",
+     "Pause first."
+    ],
+    "cues": "US survey: top triggers are 'it is cheap' and 'I deserve it', not 'I need it'. 'Today only' makes you hurry. Separate need (solves a problem) and want (nice feeling). OPTIONAL: broken phone vs newest model.",
+    "targetSeconds": 75
+   },
+   {
+    "n": 8,
+    "title": "2. Compare before you choose",
+    "keyLines": [
+     "Reason two: compare before you choose.",
+     "Step two: information search."
+    ],
+    "cues": "Covers steps 2, 3, 4. Ahmed panics after a week and buys the first AC in a rush. Salem searches online, visits stores, reads reviews, asks friends and family — looking for options, not one option.",
+    "targetSeconds": 60
+   },
+   {
+    "n": 9,
+    "title": "Salem's three criteria",
+    "keyLines": [
+     "Step three: evaluation of alternatives.",
+     "Price, quality, and energy efficiency.",
+     "The lowest price can become the highest cost.",
+     "Step four: the purchase decision.",
+     "Search. Evaluate. Decide."
+    ],
+    "cues": "Cheapest AC with high electricity = a trap, not a deal. Decision: what to buy and from whom — best price and quality. OPTIONAL: warranty and installation. Ahmed's decision was made by a notification and a countdown; Salem's was made by Salem. Comparing protects your money and from regret.",
+    "targetSeconds": 90
+   },
+   {
+    "n": 10,
+    "title": "3. Learn after you buy",
+    "keyLines": [
+     "Reason three: learn after you buy.",
+     "Step five: post-purchase evaluation."
+    ],
+    "cues": "Process doesn't end at checkout. Salem satisfied → buys same brand again, recommends it; one good decision becomes many. Ahmed's bill is high → angry, or learns: 'Next time I will compare.' A mistake that teaches is cheaper than a mistake that repeats. OPTIONAL: phone notes — what I liked, what I'd change.",
+    "targetSeconds": 90
+   },
+   {
+    "n": 11,
+    "title": "Three common objections",
+    "keyLines": [
+     "Thinking does not kill the fun. It protects it.",
+     "Thirty seconds.",
+     "The best price is zero."
+    ],
+    "cues": "'Impulse buying is fun' → pause a few seconds; best feeling is still loving it next week. 'No time' → small items don't need research; just a conscious decision. 'It was on sale' → a discount on something you don't need is spending, not saving.",
+    "targetSeconds": 75
+   },
+   {
+    "n": 12,
+    "title": "Three habits, starting today",
+    "keyLines": [
+     "First, write your need in one sentence.",
+     "Second, compare at least three options.",
+     "Third, after you buy, take one minute."
+    ],
+    "cues": "Example sentence: 'I need a new AC because mine stopped working.' Three options, three criteria. Decide if it was worth it. OPTIONAL: the 24-hour waiting rule.",
+    "targetSeconds": 60
+   },
+   {
+    "n": 13,
+    "title": "Summary",
+    "keyLines": [
+     "I am nearing the end, so let me summarize.",
+     "Need. Compare. Learn."
+    ],
+    "cues": "One: know your real need = need recognition. Two: compare = search, evaluation, decision. Three: learn after you buy = post-purchase evaluation.",
+    "targetSeconds": 40
+   },
+   {
+    "n": 14,
+    "title": "Check three things (receipt again)",
+    "keyLines": [
+     "Think before you buy."
+    ],
+    "cues": "[Pull out the receipt again] Hope your next receipt is short and planned. Check you really need it, that you compared, and after you buy that it was worth it. [long pause]",
+    "targetSeconds": 40
+   },
+   {
+    "n": 15,
+    "title": "Thank you",
+    "keyLines": [
+     "Thank you. If you have any questions, please go ahead."
+    ],
+    "cues": "Smile, eye contact, wait for questions.",
+    "targetSeconds": 15
+   }
+  ]
+ },
+ "plan": [
+  {
+   "date": "2026-12-02",
+   "sessions": [
+    {
+     "id": "20261202-1",
+     "subject": "cb",
+     "chapter": "cb1",
+     "kind": "study",
+     "label": "Consumer Behaviour – Chapter 1"
+    },
+    {
+     "id": "20261202-2",
+     "subject": "cb",
+     "chapter": "cb2",
+     "kind": "study",
+     "label": "Consumer Behaviour – Chapter 2"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "sessions": [
+    {
+     "id": "20261203-1",
+     "subject": "cb",
+     "chapter": "cb3",
+     "kind": "study",
+     "label": "Consumer Behaviour – Chapter 3"
+    },
+    {
+     "id": "20261203-2",
+     "subject": "cb",
+     "chapter": "cb4",
+     "kind": "study",
+     "label": "Consumer Behaviour – Chapter 4"
+    },
+    {
+     "id": "20261203-3",
+     "subject": "cb",
+     "chapter": "cb5",
+     "kind": "study",
+     "label": "Consumer Behaviour – Chapter 5"
+    },
+    {
+     "id": "20261203-4",
+     "subject": "sell",
+     "chapter": "sell1",
+     "kind": "study",
+     "label": "Selling – Chapter 1"
+    },
+    {
+     "id": "20261203-5",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "البرزنتيشن – احفظ سلايد 1 إلى 4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "sessions": [
+    {
+     "id": "20261204-1",
+     "subject": "cb",
+     "chapter": "cb1",
+     "kind": "review",
+     "label": "مراجعة – Consumer Behaviour – Chapter 1"
+    },
+    {
+     "id": "20261204-2",
+     "subject": "cb",
+     "chapter": "cb4",
+     "kind": "essay",
+     "label": "تدريب مقالي – Consumer Behaviour – Chapter 4"
+    },
+    {
+     "id": "20261204-3",
+     "subject": "sell",
+     "chapter": "sell2",
+     "kind": "study",
+     "label": "Selling – Chapter 2"
+    },
+    {
+     "id": "20261204-4",
+     "subject": "sell",
+     "chapter": "sell3",
+     "kind": "study",
+     "label": "Selling – Chapter 3"
+    },
+    {
+     "id": "20261204-5",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "البرزنتيشن – احفظ سلايد 5 إلى 8"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "sessions": [
+    {
+     "id": "20261205-1",
+     "subject": "cb",
+     "chapter": "cb2",
+     "kind": "review",
+     "label": "مراجعة – Consumer Behaviour – Chapter 2"
+    },
+    {
+     "id": "20261205-2",
+     "subject": "cb",
+     "chapter": "cb3",
+     "kind": "review",
+     "label": "مراجعة – Consumer Behaviour – Chapter 3"
+    },
+    {
+     "id": "20261205-3",
+     "subject": "sell",
+     "chapter": "sell4",
+     "kind": "study",
+     "label": "Selling – Chapter 4"
+    },
+    {
+     "id": "20261205-4",
+     "subject": "sell",
+     "chapter": "sell5",
+     "kind": "study",
+     "label": "Selling – Chapter 5"
+    },
+    {
+     "id": "20261205-5",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "البرزنتيشن – احفظ سلايد 9 إلى 12"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "sessions": [
+    {
+     "id": "20261206-1",
+     "subject": "cb",
+     "chapter": "cb4",
+     "kind": "review",
+     "label": "مراجعة – Consumer Behaviour – Chapter 4"
+    },
+    {
+     "id": "20261206-2",
+     "subject": "cb",
+     "chapter": "cb5",
+     "kind": "review",
+     "label": "مراجعة – Consumer Behaviour – Chapter 5"
+    },
+    {
+     "id": "20261206-3",
+     "subject": "cb",
+     "chapter": null,
+     "kind": "mock",
+     "label": "اختبار تجريبي – Consumer Behaviour"
+    },
+    {
+     "id": "20261206-4",
+     "subject": "sell",
+     "chapter": "sell1",
+     "kind": "essay",
+     "label": "تدريب مقالي – Selling – Chapter 1"
+    },
+    {
+     "id": "20261206-5",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "البرزنتيشن – سلايد 13 إلى 15 + بروفة كاملة"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "sessions": [
+    {
+     "id": "20261207-1",
+     "subject": "sell",
+     "chapter": "sell1",
+     "kind": "review",
+     "label": "مراجعة – Selling – Chapter 1"
+    },
+    {
+     "id": "20261207-2",
+     "subject": "sell",
+     "chapter": "sell3",
+     "kind": "review",
+     "label": "مراجعة – Selling – Chapter 3"
+    },
+    {
+     "id": "20261207-3",
+     "subject": "sell",
+     "chapter": "sell4",
+     "kind": "review",
+     "label": "مراجعة – Selling – Chapter 4"
+    },
+    {
+     "id": "20261207-4",
+     "subject": "sell",
+     "chapter": null,
+     "kind": "mock",
+     "label": "اختبار تجريبي – Selling"
+    },
+    {
+     "id": "20261207-5",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "بروفة كاملة بصوت عالي"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "sessions": [
+    {
+     "id": "20261208-1",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "بروفة كاملة مع التوقيت"
+    },
+    {
+     "id": "20261208-2",
+     "subject": "ps",
+     "chapter": null,
+     "kind": "rehearse",
+     "label": "بروفة كاملة قدام أحد من أهلك"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "sessions": [
+    {
+     "id": "20261210-1",
+     "subject": "adv",
+     "chapter": "adv1",
+     "kind": "study",
+     "label": "Advertising – Chapter 1"
+    },
+    {
+     "id": "20261210-2",
+     "subject": "adv",
+     "chapter": "adv2",
+     "kind": "study",
+     "label": "Advertising – Chapter 2"
+    },
+    {
+     "id": "20261210-3",
+     "subject": "adv",
+     "chapter": "adv3",
+     "kind": "study",
+     "label": "Advertising – Chapter 3"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "sessions": [
+    {
+     "id": "20261211-1",
+     "subject": "adv",
+     "chapter": "adv4",
+     "kind": "study",
+     "label": "Advertising – Chapter 4"
+    },
+    {
+     "id": "20261211-2",
+     "subject": "adv",
+     "chapter": "adv5",
+     "kind": "study",
+     "label": "Advertising – Chapter 5"
+    },
+    {
+     "id": "20261211-3",
+     "subject": "adv",
+     "chapter": "adv1",
+     "kind": "review",
+     "label": "مراجعة – Advertising – Chapter 1"
+    },
+    {
+     "id": "20261211-4",
+     "subject": "adv",
+     "chapter": "adv4",
+     "kind": "essay",
+     "label": "تدريب مقالي – Advertising – Chapter 4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "sessions": [
+    {
+     "id": "20261212-1",
+     "subject": "adv",
+     "chapter": "adv2",
+     "kind": "review",
+     "label": "مراجعة – Advertising – Chapter 2"
+    },
+    {
+     "id": "20261212-2",
+     "subject": "adv",
+     "chapter": "adv3",
+     "kind": "review",
+     "label": "مراجعة – Advertising – Chapter 3"
+    },
+    {
+     "id": "20261212-3",
+     "subject": "adv",
+     "chapter": "adv4",
+     "kind": "review",
+     "label": "مراجعة – Advertising – Chapter 4"
+    },
+    {
+     "id": "20261212-4",
+     "subject": "adv",
+     "chapter": "adv5",
+     "kind": "essay",
+     "label": "تدريب مقالي – Advertising – Chapter 5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "sessions": [
+    {
+     "id": "20261213-1",
+     "subject": "adv",
+     "chapter": "adv5",
+     "kind": "review",
+     "label": "مراجعة – Advertising – Chapter 5"
+    },
+    {
+     "id": "20261213-2",
+     "subject": "adv",
+     "chapter": "adv3",
+     "kind": "essay",
+     "label": "تدريب مقالي – Advertising – Chapter 3"
+    },
+    {
+     "id": "20261213-3",
+     "subject": "adv",
+     "chapter": null,
+     "kind": "mock",
+     "label": "اختبار تجريبي – Advertising"
+    },
+    {
+     "id": "20261213-4",
+     "subject": "adv",
+     "chapter": "adv2",
+     "kind": "essay",
+     "label": "تدريب مقالي – Advertising – Chapter 2"
+    }
+   ]
+  }
+ ]
+}
